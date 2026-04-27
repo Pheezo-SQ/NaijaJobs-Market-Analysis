@@ -1,0 +1,801 @@
+job_id,date_posted,days_open,job_title,company,industry,location,experience_level,job_type,monthly_salary_ngn,skills_required,job_views,applications,application_rate
+NJ-5001,2024-01-09,173,HR Manager,Interswitch,Fintech,Lagos,Senior Level,Full-Time,273000,"HR Software, Training, Labour Law, Excel",172,10,5.8
+NJ-5002,2024-03-12,110,Software Engineer,Zenith Bank,Banking,Ibadan,Mid Level,Contract,636000,"JavaScript, Node.js, React",76,10,13.2
+NJ-5003,2024-01-25,157,Sales Executive,PiggyVest,Fintech,Kano,Entry Level,Full-Time,376000,"CRM, Salesforce",1520,181,11.9
+NJ-5004,2024-06-07,23,Marketing Analyst,GTBank,Banking,Remote,Entry Level,Full-Time,265000,"Google Analytics, Excel, Meta Ads",1531,300,19.6
+NJ-5005,2024-03-12,110,Software Engineer,Andela,Tech,Lagos,Senior Level,Remote,692000,"Python, Node.js",1907,330,17.3
+NJ-5006,2024-02-11,140,Cybersecurity Analyst,Jumia Nigeria,E-commerce,Abuja,Mid Level,Full-Time,340000,"SIEM, Network Security, Python, ISO 27001",1943,199,10.2
+NJ-5007,2024-04-12,79,Product Manager,FairMoney,Fintech,Abuja,Senior Level,Remote,229000,"Agile, SQL",1146,38,3.3
+NJ-5008,2024-03-04,118,Software Engineer,Moniepoint,Fintech,Enugu,Mid Level,Contract,557000,"Node.js, JavaScript, Docker, Python",2349,280,11.9
+NJ-5009,2024-01-24,158,Product Manager,Moniepoint,Fintech,Port Harcourt,Senior Level,Full-Time,315000,"User Research, Product Strategy",242,19,7.9
+NJ-5010,2024-03-05,117,Business Analyst,Airtel Nigeria,Telecom,Remote,Senior Level,Contract,702000,"Jira, Stakeholder Management, Power BI",2316,10,0.4
+NJ-5011,2024-02-10,141,HR Manager,Interswitch,Fintech,Enugu,Senior Level,Remote,536000,"HR Software, Labour Law, Excel",1908,6,0.3
+NJ-5012,2024-02-11,140,Sales Executive,GTBank,Banking,Ibadan,Senior Level,Contract,256000,"Negotiation, Excel, CRM, Salesforce",2259,276,12.2
+NJ-5013,2024-05-25,36,Cloud Engineer,Flutterwave,Fintech,Ibadan,Mid Level,Full-Time,390000,"Azure, AWS, Terraform",372,15,4.0
+NJ-5014,2024-03-08,114,Sales Executive,TeamApt,Fintech,Remote,Entry Level,Remote,266000,"Salesforce, Excel",2211,315,14.2
+NJ-5015,2024-05-12,49,DevOps Engineer,Dangote Group,Manufacturing,Ibadan,Senior Level,Contract,574000,"CI/CD, AWS, Kubernetes",1899,66,3.5
+NJ-5016,2024-02-28,123,Software Engineer,Zenith Bank,Banking,Lagos,Mid Level,Contract,471000,"JavaScript, Python, Node.js, React",326,9,2.8
+NJ-5017,2024-05-26,35,Cybersecurity Analyst,Konga,E-commerce,Lagos,Mid Level,Full-Time,454000,"ISO 27001, Network Security",2410,247,10.2
+NJ-5018,2024-01-14,168,Software Engineer,TeamApt,Fintech,Remote,Mid Level,Full-Time,576000,"Node.js, Docker, JavaScript",453,20,4.4
+NJ-5019,2024-03-12,110,DevOps Engineer,Konga,E-commerce,Remote,Senior Level,Full-Time,300000,"CI/CD, Kubernetes, Linux, Docker",1944,132,6.8
+NJ-5020,2024-01-24,158,Cybersecurity Analyst,Andela,Tech,Port Harcourt,Senior Level,Remote,251000,"ISO 27001, SIEM",1018,90,8.8
+NJ-5021,2024-04-09,82,DevOps Engineer,TeamApt,Fintech,Port Harcourt,Entry Level,Full-Time,231000,"CI/CD, Docker",1136,237,20.9
+NJ-5022,2024-02-25,126,Product Manager,PiggyVest,Fintech,Enugu,Manager,Hybrid,491000,"Product Strategy, Jira, Agile, User Research",289,79,27.3
+NJ-5023,2024-05-10,51,Sales Executive,FairMoney,Fintech,Lagos,Senior Level,Full-Time,506000,"Communication, Excel, CRM",378,113,29.9
+NJ-5024,2024-05-28,33,Business Analyst,Andela,Tech,Ibadan,Entry Level,Remote,246000,"Jira, SQL",2485,25,1.0
+NJ-5025,2024-03-08,114,Marketing Analyst,Andela,Tech,Port Harcourt,Senior Level,Contract,366000,"SQL, Excel, Google Analytics",1671,72,4.3
+NJ-5026,2024-01-19,163,HR Manager,Access Bank,Banking,Port Harcourt,Mid Level,Remote,238000,"Recruitment, HR Software",2252,114,5.1
+NJ-5027,2024-05-19,42,Financial Analyst,GTBank,Banking,Abuja,Manager,Remote,328000,"SQL, Financial Modelling, Bloomberg",1289,318,24.7
+NJ-5028,2024-01-30,152,Project Manager,Carbon,Fintech,Lagos,Senior Level,Contract,548000,"Agile, MS Project",488,146,29.9
+NJ-5029,2024-01-24,158,Business Analyst,GTBank,Banking,Kano,Mid Level,Remote,333000,"Power BI, Stakeholder Management, SQL, Excel",1784,146,8.2
+NJ-5030,2024-05-23,38,Data Analyst,Flutterwave,Fintech,Kano,Senior Level,Contract,687000,"Excel, Tableau",89,8,9.0
+NJ-5031,2024-01-11,171,Data Scientist,MTN Nigeria,Telecom,Ibadan,Entry Level,Full-Time,345000,"TensorFlow, Machine Learning",1312,191,14.6
+NJ-5032,2024-02-09,142,Cloud Engineer,Paystack,Fintech,Kano,Entry Level,Full-Time,254000,"Docker, Terraform, GCP",1019,88,8.6
+NJ-5033,2024-06-28,2,Project Manager,Airtel Nigeria,Telecom,Port Harcourt,Entry Level,Remote,374000,"Agile, MS Project, PMP",492,102,20.7
+NJ-5034,2024-01-07,175,Cybersecurity Analyst,Paystack,Fintech,Remote,Mid Level,Full-Time,441000,"Python, Network Security, SIEM",841,209,24.9
+NJ-5035,2024-01-08,174,UI/UX Designer,GTBank,Banking,Remote,Entry Level,Remote,384000,"Prototyping, User Research, Sketch, Adobe XD",522,71,13.6
+NJ-5036,2024-04-08,83,Business Analyst,Moniepoint,Fintech,Kano,Entry Level,Contract,231000,"Power BI, Stakeholder Management, Jira, Excel",2411,102,4.2
+NJ-5037,2024-06-19,11,Product Manager,Paystack,Fintech,Enugu,Mid Level,Contract,482000,"Jira, SQL, User Research, Agile",1402,324,23.1
+NJ-5038,2024-03-16,106,UI/UX Designer,Interswitch,Fintech,Enugu,Manager,Contract,550000,"Sketch, User Research, Prototyping",2320,70,3.0
+NJ-5039,2024-03-18,104,Software Engineer,PiggyVest,Fintech,Enugu,Manager,Contract,1282000,"Docker, React, JavaScript, Python",1225,112,9.1
+NJ-5040,2024-06-17,13,DevOps Engineer,Moniepoint,Fintech,Ibadan,Senior Level,Full-Time,432000,"Kubernetes, CI/CD, AWS, Docker",397,77,19.4
+NJ-5041,2024-01-07,175,Financial Analyst,OPay,Fintech,Kano,Entry Level,Hybrid,323000,"SQL, Financial Modelling, Excel, Power BI",239,36,15.1
+NJ-5042,2024-03-03,119,Machine Learning Engineer,OPay,Fintech,Remote,Senior Level,Full-Time,530000,"TensorFlow, MLOps, SQL, PyTorch",654,172,26.3
+NJ-5043,2024-01-13,169,Sales Executive,Flutterwave,Fintech,Remote,Senior Level,Remote,423000,"Excel, Salesforce",2333,132,5.7
+NJ-5044,2024-05-20,41,Cloud Engineer,Interswitch,Fintech,Port Harcourt,Entry Level,Full-Time,478000,"Docker, GCP, Azure, Terraform",1876,86,4.6
+NJ-5045,2024-03-02,120,Sales Executive,TeamApt,Fintech,Port Harcourt,Entry Level,Full-Time,534000,"Communication, Salesforce, Negotiation",1174,230,19.6
+NJ-5046,2024-02-29,122,Data Scientist,Access Bank,Banking,Abuja,Entry Level,Full-Time,342000,"Machine Learning, Statistics",1618,360,22.2
+NJ-5047,2024-04-09,82,Business Analyst,Dangote Group,Manufacturing,Lagos,Mid Level,Full-Time,402000,"Excel, SQL, Stakeholder Management",2442,361,14.8
+NJ-5048,2024-02-26,125,Data Analyst,Moniepoint,Fintech,Port Harcourt,Mid Level,Hybrid,378000,"Excel, SQL, Tableau",1167,228,19.5
+NJ-5049,2024-04-10,81,Machine Learning Engineer,Flutterwave,Fintech,Port Harcourt,Mid Level,Contract,412000,"TensorFlow, MLOps, Python, PyTorch",2474,293,11.8
+NJ-5050,2024-04-07,84,HR Manager,Flutterwave,Fintech,Lagos,Mid Level,Full-Time,442000,"HR Software, Labour Law",1390,113,8.1
+NJ-5051,2024-01-05,177,Machine Learning Engineer,Konga,E-commerce,Kano,Senior Level,Full-Time,594000,"PyTorch, Python, TensorFlow",2259,31,1.4
+NJ-5052,2024-01-06,176,UI/UX Designer,Zenith Bank,Banking,Enugu,Entry Level,Hybrid,221000,"Adobe XD, Prototyping",674,66,9.8
+NJ-5053,2024-02-11,140,Business Analyst,TeamApt,Fintech,Enugu,Entry Level,Hybrid,262000,"Power BI, Jira, Excel, Stakeholder Management",1324,60,4.5
+NJ-5054,2024-06-25,5,Marketing Analyst,Flutterwave,Fintech,Kano,Mid Level,Hybrid,397000,"SQL, Google Analytics, Excel",1044,57,5.5
+NJ-5055,2024-06-18,12,Sales Executive,Access Bank,Banking,Remote,Senior Level,Remote,497000,"Negotiation, Salesforce",1567,40,2.6
+NJ-5056,2024-02-09,142,Financial Analyst,Konga,E-commerce,Lagos,Senior Level,Remote,255000,"SQL, Bloomberg, Power BI",1833,95,5.2
+NJ-5057,2024-05-31,30,Sales Executive,Carbon,Fintech,Enugu,Entry Level,Remote,482000,"Salesforce, Communication, Negotiation",1149,170,14.8
+NJ-5058,2024-03-27,95,Cybersecurity Analyst,Zenith Bank,Banking,Remote,Manager,Full-Time,436000,"Compliance, ISO 27001",167,36,21.6
+NJ-5059,2024-01-03,179,Cybersecurity Analyst,Konga,E-commerce,Abuja,Mid Level,Full-Time,335000,"Python, ISO 27001, Compliance",2166,102,4.7
+NJ-5060,2024-01-24,158,Data Scientist,Zenith Bank,Banking,Enugu,Mid Level,Contract,526000,"TensorFlow, Statistics, Machine Learning, Python",1255,118,9.4
+NJ-5061,2024-03-31,91,DevOps Engineer,Zenith Bank,Banking,Kano,Senior Level,Full-Time,490000,"AWS, CI/CD, Linux, Kubernetes",1908,143,7.5
+NJ-5062,2024-05-03,58,Product Manager,GTBank,Banking,Abuja,Entry Level,Full-Time,263000,"User Research, Jira, Agile, SQL",1182,375,31.7
+NJ-5063,2024-03-18,104,Marketing Analyst,Carbon,Fintech,Ibadan,Entry Level,Full-Time,302000,"SQL, Excel, Google Analytics",107,27,25.2
+NJ-5064,2024-05-26,35,Financial Analyst,MTN Nigeria,Telecom,Kano,Entry Level,Full-Time,353000,"Financial Modelling, Bloomberg, Excel, SQL",1214,245,20.2
+NJ-5065,2024-05-05,56,Machine Learning Engineer,Cowrywise,Fintech,Kano,Entry Level,Full-Time,450000,"Python, MLOps",353,78,22.1
+NJ-5066,2024-05-22,39,HR Manager,Paystack,Fintech,Abuja,Entry Level,Contract,359000,"Excel, HR Software",1754,315,18.0
+NJ-5067,2024-05-25,36,Marketing Analyst,OPay,Fintech,Abuja,Senior Level,Full-Time,432000,"Power BI, Meta Ads, SQL",296,83,28.0
+NJ-5068,2024-02-14,137,Sales Executive,Interswitch,Fintech,Remote,Entry Level,Full-Time,546000,"Excel, Communication",2310,43,1.9
+NJ-5069,2024-03-13,109,Business Analyst,Flutterwave,Fintech,Port Harcourt,Mid Level,Contract,356000,"SQL, Power BI",1909,41,2.1
+NJ-5070,2024-05-19,42,HR Manager,Zenith Bank,Banking,Kano,Senior Level,Contract,547000,"Recruitment, HR Software",970,81,8.4
+NJ-5071,2024-04-29,62,Cloud Engineer,GTBank,Banking,Remote,Entry Level,Full-Time,361000,"Docker, GCP, Azure, AWS",1295,363,28.0
+NJ-5072,2024-06-03,27,DevOps Engineer,GTBank,Banking,Ibadan,Mid Level,Full-Time,514000,"CI/CD, AWS",1075,18,1.7
+NJ-5073,2024-02-14,137,Data Scientist,Zenith Bank,Banking,Enugu,Senior Level,Contract,1198000,"SQL, Python",1977,270,13.7
+NJ-5074,2024-04-14,77,HR Manager,Cowrywise,Fintech,Kano,Entry Level,Contract,533000,"HR Software, Recruitment, Excel",1415,169,11.9
+NJ-5075,2024-01-23,159,HR Manager,Interswitch,Fintech,Remote,Entry Level,Full-Time,460000,"Recruitment, HR Software, Excel",1338,134,10.0
+NJ-5076,2024-02-18,133,UI/UX Designer,Interswitch,Fintech,Remote,Mid Level,Contract,201000,"Prototyping, User Research, Adobe XD, Figma",2173,190,8.7
+NJ-5077,2024-02-01,150,Marketing Analyst,TeamApt,Fintech,Enugu,Mid Level,Full-Time,340000,"SQL, Excel, Power BI, Meta Ads",168,45,26.8
+NJ-5078,2024-04-28,63,Marketing Analyst,Zenith Bank,Banking,Enugu,Entry Level,Contract,490000,"Google Analytics, SQL, Power BI",531,170,32.0
+NJ-5079,2024-03-03,119,Cybersecurity Analyst,MTN Nigeria,Telecom,Port Harcourt,Manager,Full-Time,570000,"Compliance, ISO 27001, Network Security",1920,287,14.9
+NJ-5080,2024-04-16,75,Business Analyst,Sterling Bank,Banking,Abuja,Manager,Contract,1261000,"Excel, Power BI",1442,264,18.3
+NJ-5081,2024-03-29,93,Product Manager,Flutterwave,Fintech,Kano,Senior Level,Remote,504000,"Product Strategy, Jira, User Research, SQL",1411,287,20.3
+NJ-5082,2024-01-12,170,Project Manager,FairMoney,Fintech,Port Harcourt,Mid Level,Full-Time,299000,"Agile, Risk Management, PMP, Stakeholder Mgmt",1353,386,28.5
+NJ-5083,2024-02-02,149,Machine Learning Engineer,Sterling Bank,Banking,Port Harcourt,Manager,Remote,542000,"MLOps, Python",2107,307,14.6
+NJ-5084,2024-06-16,14,UI/UX Designer,Interswitch,Fintech,Remote,Senior Level,Full-Time,440000,"Adobe XD, User Research",682,24,3.5
+NJ-5085,2024-06-09,21,Machine Learning Engineer,GTBank,Banking,Kano,Mid Level,Full-Time,242000,"SQL, MLOps, TensorFlow",2048,282,13.8
+NJ-5086,2024-01-26,156,Data Analyst,OPay,Fintech,Lagos,Entry Level,Contract,225000,"Python, Excel",461,118,25.6
+NJ-5087,2024-03-03,119,Business Analyst,Access Bank,Banking,Lagos,Entry Level,Remote,217000,"Power BI, Stakeholder Management, Excel",2225,215,9.7
+NJ-5088,2024-02-29,122,Marketing Analyst,Airtel Nigeria,Telecom,Abuja,Entry Level,Contract,401000,"SQL, Meta Ads, Excel, Google Analytics",1938,331,17.1
+NJ-5089,2024-04-23,68,Product Manager,Cowrywise,Fintech,Kano,Senior Level,Remote,444000,"User Research, Jira, Agile",1465,305,20.8
+NJ-5090,2024-04-07,84,Product Manager,PiggyVest,Fintech,Enugu,Entry Level,Remote,304000,"Product Strategy, Agile, User Research",2392,188,7.9
+NJ-5091,2024-06-24,6,Marketing Analyst,Access Bank,Banking,Enugu,Entry Level,Hybrid,545000,"Excel, Google Analytics, Power BI",250,82,32.8
+NJ-5092,2024-06-07,23,Sales Executive,TeamApt,Fintech,Remote,Manager,Full-Time,321000,"Negotiation, Excel, Communication, CRM",1076,352,32.7
+NJ-5093,2024-04-03,88,Project Manager,MTN Nigeria,Telecom,Enugu,Entry Level,Contract,221000,"Risk Management, PMP, MS Project",588,28,4.8
+NJ-5094,2024-05-03,58,Cloud Engineer,Access Bank,Banking,Kano,Senior Level,Full-Time,269000,"GCP, Docker, AWS, Azure",1258,387,30.8
+NJ-5095,2024-01-24,158,Cybersecurity Analyst,Konga,E-commerce,Remote,Entry Level,Hybrid,274000,"Compliance, Python",1666,12,0.7
+NJ-5096,2024-04-05,86,Product Manager,FairMoney,Fintech,Lagos,Mid Level,Contract,552000,"User Research, Product Strategy, SQL",493,64,13.0
+NJ-5097,2024-06-28,2,Machine Learning Engineer,Flutterwave,Fintech,Ibadan,Senior Level,Contract,520000,"Python, MLOps",1287,337,26.2
+NJ-5098,2024-05-17,44,DevOps Engineer,Interswitch,Fintech,Abuja,Entry Level,Full-Time,458000,"Docker, Kubernetes",605,104,17.2
+NJ-5099,2024-06-16,14,Machine Learning Engineer,Jumia Nigeria,E-commerce,Enugu,Manager,Contract,483000,"SQL, TensorFlow, MLOps",455,130,28.6
+NJ-5100,2024-06-24,6,Marketing Analyst,PiggyVest,Fintech,Kano,Entry Level,Full-Time,432000,"SQL, Excel, Google Analytics",1554,283,18.2
+NJ-5101,2024-06-12,18,Cloud Engineer,Jumia Nigeria,E-commerce,Lagos,Mid Level,Full-Time,264000,"AWS, Azure, GCP",2495,15,0.6
+NJ-5102,2024-05-30,31,Data Analyst,Konga,E-commerce,Abuja,Manager,Remote,1115000,"Tableau, SQL",934,124,13.3
+NJ-5103,2024-02-14,137,UI/UX Designer,MTN Nigeria,Telecom,Remote,Manager,Full-Time,276000,"Prototyping, Sketch",500,11,2.2
+NJ-5104,2024-01-14,168,Business Analyst,Flutterwave,Fintech,Kano,Senior Level,Full-Time,670000,"SQL, Power BI",569,112,19.7
+NJ-5105,2024-06-06,24,Financial Analyst,Interswitch,Fintech,Enugu,Entry Level,Full-Time,390000,"Power BI, Excel, Financial Modelling, Bloomberg",227,71,31.3
+NJ-5106,2024-04-23,68,Product Manager,Cowrywise,Fintech,Enugu,Manager,Full-Time,451000,"Product Strategy, Agile, Jira",351,15,4.3
+NJ-5107,2024-04-26,65,UI/UX Designer,OPay,Fintech,Abuja,Entry Level,Full-Time,532000,"Prototyping, Sketch, Adobe XD, User Research",2120,314,14.8
+NJ-5108,2024-04-15,76,DevOps Engineer,Interswitch,Fintech,Remote,Senior Level,Remote,541000,"Kubernetes, CI/CD, Linux, Docker",1438,237,16.5
+NJ-5109,2024-05-01,60,DevOps Engineer,PiggyVest,Fintech,Enugu,Entry Level,Full-Time,549000,"AWS, Kubernetes, Linux",324,16,4.9
+NJ-5110,2024-05-30,31,Cybersecurity Analyst,Andela,Tech,Lagos,Mid Level,Remote,395000,"ISO 27001, SIEM",2350,292,12.4
+NJ-5111,2024-03-20,102,UI/UX Designer,Interswitch,Fintech,Port Harcourt,Mid Level,Contract,593000,"Figma, Sketch, User Research",1490,58,3.9
+NJ-5112,2024-03-12,110,Marketing Analyst,Carbon,Fintech,Abuja,Entry Level,Full-Time,257000,"Power BI, Excel, Google Analytics",2401,120,5.0
+NJ-5113,2024-01-08,174,Project Manager,PiggyVest,Fintech,Remote,Mid Level,Remote,526000,"Stakeholder Mgmt, PMP, MS Project, Agile",788,144,18.3
+NJ-5114,2024-01-24,158,Sales Executive,Access Bank,Banking,Kano,Mid Level,Full-Time,275000,"Salesforce, CRM, Communication, Negotiation",2222,115,5.2
+NJ-5115,2024-02-09,142,DevOps Engineer,PiggyVest,Fintech,Port Harcourt,Mid Level,Full-Time,578000,"Linux, Docker, CI/CD",694,198,28.5
+NJ-5116,2024-03-10,112,Marketing Analyst,Paystack,Fintech,Enugu,Entry Level,Full-Time,422000,"Power BI, Meta Ads, SQL",932,267,28.6
+NJ-5117,2024-02-26,125,Data Scientist,Jumia Nigeria,E-commerce,Port Harcourt,Entry Level,Contract,355000,"Statistics, SQL, Python",1668,311,18.6
+NJ-5118,2024-01-02,180,Data Analyst,Flutterwave,Fintech,Abuja,Mid Level,Full-Time,336000,"Power BI, Tableau, Python",2087,387,18.5
+NJ-5119,2024-04-21,70,DevOps Engineer,Airtel Nigeria,Telecom,Abuja,Mid Level,Remote,462000,"AWS, Docker, Kubernetes, CI/CD",126,34,27.0
+NJ-5120,2024-01-06,176,Cloud Engineer,Andela,Tech,Remote,Mid Level,Full-Time,412000,"Terraform, GCP, AWS, Azure",1380,92,6.7
+NJ-5121,2024-05-30,31,Project Manager,OPay,Fintech,Port Harcourt,Senior Level,Hybrid,246000,"PMP, Agile, Risk Management",1690,273,16.2
+NJ-5122,2024-05-15,46,Data Scientist,Sterling Bank,Banking,Remote,Mid Level,Full-Time,575000,"Python, Statistics",2138,104,4.9
+NJ-5123,2024-03-06,116,Cloud Engineer,Jumia Nigeria,E-commerce,Kano,Senior Level,Remote,277000,"AWS, Azure",858,93,10.8
+NJ-5124,2024-05-24,37,Marketing Analyst,MTN Nigeria,Telecom,Remote,Senior Level,Full-Time,529000,"Meta Ads, Power BI, Excel",1373,326,23.7
+NJ-5125,2024-05-09,52,UI/UX Designer,MTN Nigeria,Telecom,Port Harcourt,Entry Level,Full-Time,359000,"Prototyping, Figma, Adobe XD",353,44,12.5
+NJ-5126,2024-04-25,66,Machine Learning Engineer,Cowrywise,Fintech,Lagos,Entry Level,Remote,240000,"Python, MLOps, TensorFlow, SQL",2391,338,14.1
+NJ-5127,2024-01-22,160,Software Engineer,Konga,E-commerce,Ibadan,Mid Level,Full-Time,382000,"Python, React, Node.js",2116,335,15.8
+NJ-5128,2024-03-13,109,Business Analyst,Paystack,Fintech,Abuja,Senior Level,Hybrid,775000,"Jira, SQL, Stakeholder Management, Power BI",1636,214,13.1
+NJ-5129,2024-05-22,39,Project Manager,Konga,E-commerce,Enugu,Mid Level,Remote,539000,"PMP, MS Project, Stakeholder Mgmt",1633,150,9.2
+NJ-5130,2024-06-16,14,Product Manager,OPay,Fintech,Remote,Entry Level,Full-Time,548000,"SQL, User Research",1655,71,4.3
+NJ-5131,2024-06-14,16,Marketing Analyst,Andela,Tech,Kano,Mid Level,Contract,372000,"Power BI, Google Analytics",1784,265,14.9
+NJ-5132,2024-02-09,142,UI/UX Designer,Flutterwave,Fintech,Kano,Mid Level,Hybrid,379000,"Adobe XD, Prototyping, Figma",366,42,11.5
+NJ-5133,2024-06-01,29,Cybersecurity Analyst,Interswitch,Fintech,Ibadan,Senior Level,Remote,476000,"Python, Network Security",1593,83,5.2
+NJ-5134,2024-06-22,8,Business Analyst,Airtel Nigeria,Telecom,Remote,Senior Level,Contract,587000,"Stakeholder Management, Excel, SQL, Power BI",1022,232,22.7
+NJ-5135,2024-02-19,132,Marketing Analyst,Access Bank,Banking,Remote,Senior Level,Full-Time,480000,"Excel, Meta Ads",1556,352,22.6
+NJ-5136,2024-03-05,117,Marketing Analyst,Cowrywise,Fintech,Port Harcourt,Senior Level,Remote,464000,"Meta Ads, SQL, Google Analytics, Excel",263,87,33.1
+NJ-5137,2024-02-11,140,Machine Learning Engineer,Jumia Nigeria,E-commerce,Ibadan,Manager,Remote,470000,"PyTorch, Python",1167,235,20.1
+NJ-5138,2024-01-14,168,Cloud Engineer,Carbon,Fintech,Abuja,Senior Level,Full-Time,316000,"GCP, AWS, Azure",1673,262,15.7
+NJ-5139,2024-02-05,146,UI/UX Designer,Zenith Bank,Banking,Port Harcourt,Manager,Full-Time,215000,"Figma, Sketch, Prototyping",206,41,19.9
+NJ-5140,2024-01-05,177,Cloud Engineer,TeamApt,Fintech,Enugu,Senior Level,Remote,446000,"Docker, AWS, Terraform",1098,115,10.5
+NJ-5141,2024-03-18,104,Cybersecurity Analyst,MTN Nigeria,Telecom,Ibadan,Manager,Contract,422000,"Python, Network Security",549,17,3.1
+NJ-5142,2024-05-11,50,Software Engineer,PiggyVest,Fintech,Enugu,Senior Level,Full-Time,708000,"Docker, Python, React",2405,128,5.3
+NJ-5143,2024-05-14,47,Sales Executive,MTN Nigeria,Telecom,Kano,Mid Level,Contract,326000,"Salesforce, Excel, Negotiation, CRM",1527,39,2.6
+NJ-5144,2024-04-09,82,Financial Analyst,FairMoney,Fintech,Ibadan,Senior Level,Contract,211000,"Bloomberg, Excel, SQL",1579,134,8.5
+NJ-5145,2024-03-31,91,Sales Executive,Flutterwave,Fintech,Kano,Senior Level,Full-Time,584000,"CRM, Negotiation, Communication, Salesforce",2286,178,7.8
+NJ-5146,2024-04-27,64,Cybersecurity Analyst,Airtel Nigeria,Telecom,Remote,Senior Level,Full-Time,565000,"Network Security, ISO 27001, SIEM",201,23,11.4
+NJ-5147,2024-06-14,16,Software Engineer,Paystack,Fintech,Remote,Entry Level,Full-Time,261000,"Node.js, Docker, JavaScript, Python",832,151,18.1
+NJ-5148,2024-03-27,95,UI/UX Designer,Paystack,Fintech,Remote,Senior Level,Full-Time,393000,"User Research, Prototyping, Adobe XD",815,259,31.8
+NJ-5149,2024-05-19,42,Sales Executive,TeamApt,Fintech,Kano,Manager,Contract,243000,"Salesforce, CRM, Excel, Communication",1253,169,13.5
+NJ-5150,2024-03-30,92,Data Scientist,Andela,Tech,Kano,Senior Level,Full-Time,1016000,"TensorFlow, Machine Learning, SQL, Statistics",1881,26,1.4
+NJ-5151,2024-05-11,50,Sales Executive,Jumia Nigeria,E-commerce,Ibadan,Manager,Full-Time,230000,"Salesforce, Negotiation",705,12,1.7
+NJ-5152,2024-04-08,83,Business Analyst,OPay,Fintech,Enugu,Senior Level,Full-Time,535000,"Power BI, Jira",2373,21,0.9
+NJ-5153,2024-05-15,46,Marketing Analyst,MTN Nigeria,Telecom,Enugu,Mid Level,Full-Time,433000,"Power BI, SQL",1553,208,13.4
+NJ-5154,2024-01-31,151,UI/UX Designer,GTBank,Banking,Abuja,Manager,Full-Time,298000,"Prototyping, User Research, Sketch",1122,138,12.3
+NJ-5155,2024-01-19,163,Sales Executive,Cowrywise,Fintech,Abuja,Manager,Full-Time,458000,"CRM, Excel",1901,93,4.9
+NJ-5156,2024-03-17,105,Cloud Engineer,Cowrywise,Fintech,Lagos,Senior Level,Hybrid,368000,"GCP, AWS, Docker, Azure",695,187,26.9
+NJ-5157,2024-01-07,175,Sales Executive,Airtel Nigeria,Telecom,Remote,Mid Level,Full-Time,305000,"Excel, Salesforce",1528,288,18.8
+NJ-5158,2024-04-11,80,Marketing Analyst,Jumia Nigeria,E-commerce,Port Harcourt,Senior Level,Contract,521000,"Google Analytics, Excel",2010,274,13.6
+NJ-5159,2024-02-02,149,DevOps Engineer,PiggyVest,Fintech,Remote,Mid Level,Full-Time,366000,"Docker, CI/CD, Kubernetes, AWS",2308,332,14.4
+NJ-5160,2024-03-18,104,Marketing Analyst,Airtel Nigeria,Telecom,Remote,Manager,Full-Time,229000,"Power BI, SQL",724,46,6.4
+NJ-5161,2024-06-11,19,UI/UX Designer,Zenith Bank,Banking,Kano,Manager,Contract,349000,"Sketch, Adobe XD",2306,145,6.3
+NJ-5162,2024-05-24,37,Business Analyst,Access Bank,Banking,Ibadan,Mid Level,Contract,324000,"Jira, SQL, Excel, Stakeholder Management",218,8,3.7
+NJ-5163,2024-06-13,17,Data Scientist,Paystack,Fintech,Enugu,Senior Level,Full-Time,811000,"TensorFlow, Python, Machine Learning, SQL",1287,252,19.6
+NJ-5164,2024-02-22,129,Software Engineer,Sterling Bank,Banking,Kano,Mid Level,Contract,433000,"Node.js, Docker, JavaScript",1443,315,21.8
+NJ-5165,2024-05-23,38,Business Analyst,Konga,E-commerce,Remote,Senior Level,Remote,681000,"SQL, Power BI, Stakeholder Management",484,86,17.8
+NJ-5166,2024-06-06,24,Software Engineer,Cowrywise,Fintech,Lagos,Entry Level,Full-Time,205000,"React, Node.js",1762,132,7.5
+NJ-5167,2024-05-11,50,Cybersecurity Analyst,Airtel Nigeria,Telecom,Remote,Mid Level,Contract,364000,"Network Security, Compliance",1962,260,13.3
+NJ-5168,2024-03-31,91,Cloud Engineer,Access Bank,Banking,Port Harcourt,Entry Level,Hybrid,465000,"Azure, Docker, GCP",249,11,4.4
+NJ-5169,2024-04-20,71,Product Manager,TeamApt,Fintech,Ibadan,Senior Level,Contract,447000,"User Research, Agile, Product Strategy",598,72,12.0
+NJ-5170,2024-01-19,163,Sales Executive,Jumia Nigeria,E-commerce,Remote,Mid Level,Full-Time,227000,"Communication, Excel, Salesforce, Negotiation",1632,263,16.1
+NJ-5171,2024-04-10,81,Machine Learning Engineer,FairMoney,Fintech,Kano,Senior Level,Contract,520000,"TensorFlow, Python",1578,178,11.3
+NJ-5172,2024-03-26,96,Financial Analyst,Jumia Nigeria,E-commerce,Remote,Entry Level,Contract,410000,"Excel, Power BI, Bloomberg, SQL",1990,270,13.6
+NJ-5173,2024-03-17,105,Machine Learning Engineer,MTN Nigeria,Telecom,Ibadan,Senior Level,Full-Time,521000,"TensorFlow, MLOps, PyTorch",2481,177,7.1
+NJ-5174,2024-06-21,9,Financial Analyst,Carbon,Fintech,Ibadan,Mid Level,Contract,449000,"SQL, Power BI",498,111,22.3
+NJ-5175,2024-03-08,114,Marketing Analyst,Access Bank,Banking,Remote,Senior Level,Remote,530000,"Power BI, Meta Ads",2419,300,12.4
+NJ-5176,2024-05-26,35,Software Engineer,Paystack,Fintech,Ibadan,Mid Level,Contract,549000,"JavaScript, Python",500,53,10.6
+NJ-5177,2024-01-16,166,Data Analyst,Cowrywise,Fintech,Kano,Mid Level,Full-Time,353000,"Tableau, Excel, Power BI",615,137,22.3
+NJ-5178,2024-03-28,94,Software Engineer,FairMoney,Fintech,Kano,Manager,Full-Time,1495000,"JavaScript, Node.js, React",2287,186,8.1
+NJ-5179,2024-02-23,128,HR Manager,GTBank,Banking,Ibadan,Mid Level,Hybrid,346000,"Labour Law, Excel, Recruitment, Training",2052,167,8.1
+NJ-5180,2024-03-29,93,Machine Learning Engineer,Jumia Nigeria,E-commerce,Ibadan,Manager,Remote,343000,"Python, MLOps, TensorFlow",649,79,12.2
+NJ-5181,2024-05-23,38,Data Analyst,Access Bank,Banking,Enugu,Entry Level,Hybrid,217000,"Excel, SQL, Python, Tableau",1162,75,6.5
+NJ-5182,2024-01-26,156,Data Scientist,OPay,Fintech,Enugu,Mid Level,Full-Time,678000,"Machine Learning, Python",1742,174,10.0
+NJ-5183,2024-05-02,59,Sales Executive,TeamApt,Fintech,Lagos,Senior Level,Full-Time,489000,"Salesforce, Communication",866,152,17.6
+NJ-5184,2024-02-15,136,UI/UX Designer,Access Bank,Banking,Enugu,Entry Level,Remote,542000,"Adobe XD, Figma, User Research, Prototyping",198,58,29.3
+NJ-5185,2024-05-25,36,DevOps Engineer,TeamApt,Fintech,Abuja,Manager,Hybrid,352000,"Docker, AWS",489,90,18.4
+NJ-5186,2024-03-25,97,Product Manager,Cowrywise,Fintech,Enugu,Mid Level,Full-Time,270000,"Product Strategy, SQL, Agile, User Research",715,192,26.9
+NJ-5187,2024-04-19,72,Machine Learning Engineer,GTBank,Banking,Enugu,Entry Level,Remote,355000,"TensorFlow, SQL, PyTorch, MLOps",2160,172,8.0
+NJ-5188,2024-04-08,83,Data Scientist,Sterling Bank,Banking,Enugu,Entry Level,Hybrid,325000,"Machine Learning, Python, Statistics",1014,233,23.0
+NJ-5189,2024-06-19,11,Project Manager,GTBank,Banking,Kano,Mid Level,Remote,206000,"MS Project, Agile, PMP",534,124,23.2
+NJ-5190,2024-06-06,24,Product Manager,Airtel Nigeria,Telecom,Port Harcourt,Senior Level,Hybrid,569000,"Agile, SQL, Jira",954,117,12.3
+NJ-5191,2024-06-19,11,Business Analyst,TeamApt,Fintech,Abuja,Mid Level,Hybrid,378000,"Jira, Stakeholder Management, Power BI",944,131,13.9
+NJ-5192,2024-01-16,166,HR Manager,OPay,Fintech,Remote,Senior Level,Contract,477000,"Labour Law, HR Software, Training, Recruitment",2293,263,11.5
+NJ-5193,2024-05-29,32,Software Engineer,Moniepoint,Fintech,Ibadan,Entry Level,Full-Time,316000,"Python, JavaScript, React",2052,51,2.5
+NJ-5194,2024-04-28,63,Cloud Engineer,Carbon,Fintech,Port Harcourt,Senior Level,Full-Time,469000,"Terraform, AWS, GCP",1312,375,28.6
+NJ-5195,2024-03-29,93,Data Analyst,Sterling Bank,Banking,Kano,Senior Level,Remote,853000,"Python, Excel",311,74,23.8
+NJ-5196,2024-04-06,85,Data Analyst,Andela,Tech,Port Harcourt,Entry Level,Full-Time,186000,"Excel, Power BI, SQL, Tableau",1588,46,2.9
+NJ-5197,2024-01-01,181,HR Manager,FairMoney,Fintech,Abuja,Senior Level,Full-Time,294000,"Recruitment, Excel, Labour Law, HR Software",143,24,16.8
+NJ-5198,2024-02-18,133,Machine Learning Engineer,FairMoney,Fintech,Port Harcourt,Mid Level,Remote,330000,"PyTorch, TensorFlow, MLOps",512,13,2.5
+NJ-5199,2024-01-26,156,Project Manager,PiggyVest,Fintech,Ibadan,Senior Level,Remote,208000,"Agile, PMP",2482,22,0.9
+NJ-5200,2024-02-29,122,Machine Learning Engineer,OPay,Fintech,Enugu,Senior Level,Full-Time,588000,"MLOps, SQL",2260,116,5.1
+NJ-5201,2024-02-06,145,Project Manager,Paystack,Fintech,Abuja,Mid Level,Full-Time,584000,"MS Project, Stakeholder Mgmt, PMP, Agile",2185,118,5.4
+NJ-5202,2024-01-13,169,DevOps Engineer,Access Bank,Banking,Kano,Entry Level,Hybrid,585000,"CI/CD, Linux",1460,334,22.9
+NJ-5203,2024-02-17,134,HR Manager,Sterling Bank,Banking,Remote,Mid Level,Contract,414000,"Labour Law, Recruitment",2253,247,11.0
+NJ-5204,2024-04-16,75,Software Engineer,Zenith Bank,Banking,Kano,Senior Level,Full-Time,893000,"Docker, Node.js",2332,276,11.8
+NJ-5205,2024-02-18,133,Business Analyst,Sterling Bank,Banking,Abuja,Entry Level,Full-Time,161000,"Power BI, Excel, Jira",261,39,14.9
+NJ-5206,2024-03-26,96,DevOps Engineer,OPay,Fintech,Ibadan,Entry Level,Full-Time,599000,"Linux, Kubernetes, CI/CD, Docker",1291,12,0.9
+NJ-5207,2024-04-11,80,Software Engineer,Dangote Group,Manufacturing,Enugu,Entry Level,Hybrid,306000,"Docker, JavaScript",1030,287,27.9
+NJ-5208,2024-01-26,156,UI/UX Designer,Access Bank,Banking,Port Harcourt,Mid Level,Contract,362000,"Sketch, User Research, Adobe XD",1973,394,20.0
+NJ-5209,2024-03-07,115,Cybersecurity Analyst,Konga,E-commerce,Abuja,Mid Level,Full-Time,495000,"Network Security, SIEM",2316,304,13.1
+NJ-5210,2024-03-06,116,Marketing Analyst,PiggyVest,Fintech,Kano,Entry Level,Full-Time,399000,"SQL, Meta Ads, Excel, Power BI",2051,375,18.3
+NJ-5211,2024-02-17,134,HR Manager,TeamApt,Fintech,Port Harcourt,Entry Level,Remote,289000,"Training, Recruitment",2270,333,14.7
+NJ-5212,2024-06-10,20,Data Analyst,Carbon,Fintech,Lagos,Senior Level,Full-Time,575000,"Excel, SQL",997,39,3.9
+NJ-5213,2024-01-05,177,Sales Executive,MTN Nigeria,Telecom,Lagos,Entry Level,Full-Time,232000,"Communication, Salesforce, Negotiation, Excel",77,22,28.6
+NJ-5214,2024-01-28,154,Financial Analyst,PiggyVest,Fintech,Lagos,Entry Level,Remote,481000,"Excel, Bloomberg, Power BI",444,139,31.3
+NJ-5215,2024-04-13,78,Business Analyst,Zenith Bank,Banking,Abuja,Mid Level,Full-Time,373000,"Stakeholder Management, Excel, SQL",1930,294,15.2
+NJ-5216,2024-04-06,85,Software Engineer,Zenith Bank,Banking,Kano,Senior Level,Remote,993000,"Python, Docker, JavaScript, React",2313,248,10.7
+NJ-5217,2024-02-28,123,Data Analyst,Flutterwave,Fintech,Enugu,Entry Level,Full-Time,264000,"Power BI, Python, Tableau, Excel",915,295,32.2
+NJ-5218,2024-01-05,177,Machine Learning Engineer,GTBank,Banking,Lagos,Manager,Contract,347000,"SQL, Python, MLOps, TensorFlow",898,78,8.7
+NJ-5219,2024-02-05,146,Project Manager,Sterling Bank,Banking,Lagos,Entry Level,Contract,497000,"Stakeholder Mgmt, MS Project, Agile",371,69,18.6
+NJ-5220,2024-01-08,174,Sales Executive,Jumia Nigeria,E-commerce,Lagos,Entry Level,Full-Time,240000,"Communication, Salesforce, Excel",1169,235,20.1
+NJ-5221,2024-03-04,118,Machine Learning Engineer,Zenith Bank,Banking,Kano,Mid Level,Full-Time,297000,"SQL, MLOps, Python, TensorFlow",351,15,4.3
+NJ-5222,2024-01-24,158,Product Manager,MTN Nigeria,Telecom,Port Harcourt,Senior Level,Contract,588000,"SQL, User Research, Agile",71,14,19.7
+NJ-5223,2024-01-07,175,Machine Learning Engineer,Jumia Nigeria,E-commerce,Remote,Entry Level,Full-Time,298000,"MLOps, SQL, Python",417,95,22.8
+NJ-5224,2024-04-09,82,Financial Analyst,Andela,Tech,Ibadan,Mid Level,Full-Time,402000,"SQL, Bloomberg",396,67,16.9
+NJ-5225,2024-01-17,165,Marketing Analyst,Carbon,Fintech,Abuja,Senior Level,Full-Time,341000,"Excel, Meta Ads, Google Analytics",734,116,15.8
+NJ-5226,2024-04-27,64,Product Manager,PiggyVest,Fintech,Kano,Mid Level,Full-Time,332000,"Product Strategy, Jira",488,39,8.0
+NJ-5227,2024-06-01,29,Product Manager,Flutterwave,Fintech,Port Harcourt,Mid Level,Contract,373000,"SQL, Product Strategy, User Research",607,81,13.3
+NJ-5228,2024-03-03,119,UI/UX Designer,OPay,Fintech,Enugu,Entry Level,Full-Time,409000,"Sketch, User Research, Prototyping",1384,197,14.2
+NJ-5229,2024-02-23,128,Product Manager,Sterling Bank,Banking,Kano,Entry Level,Contract,510000,"Jira, Agile, SQL, User Research",1845,154,8.3
+NJ-5230,2024-03-05,117,Cybersecurity Analyst,Andela,Tech,Remote,Senior Level,Remote,553000,"Network Security, Python, SIEM",681,188,27.6
+NJ-5231,2024-01-10,172,DevOps Engineer,Sterling Bank,Banking,Lagos,Mid Level,Contract,505000,"Linux, CI/CD, AWS",1522,364,23.9
+NJ-5232,2024-05-24,37,Cloud Engineer,FairMoney,Fintech,Ibadan,Mid Level,Full-Time,330000,"GCP, Azure, Docker, AWS",1686,390,23.1
+NJ-5233,2024-04-10,81,UI/UX Designer,PiggyVest,Fintech,Lagos,Entry Level,Full-Time,468000,"Prototyping, Adobe XD, User Research, Sketch",1946,400,20.6
+NJ-5234,2024-01-22,160,HR Manager,Moniepoint,Fintech,Enugu,Mid Level,Full-Time,213000,"HR Software, Labour Law, Excel",525,41,7.8
+NJ-5235,2024-06-27,3,UI/UX Designer,Access Bank,Banking,Kano,Mid Level,Full-Time,453000,"User Research, Figma, Adobe XD",1903,168,8.8
+NJ-5236,2024-03-03,119,Data Scientist,Access Bank,Banking,Lagos,Senior Level,Full-Time,1145000,"Python, Machine Learning, SQL",2163,94,4.3
+NJ-5237,2024-06-17,13,Financial Analyst,Airtel Nigeria,Telecom,Kano,Mid Level,Hybrid,322000,"Financial Modelling, Power BI, SQL",1820,207,11.4
+NJ-5238,2024-05-27,34,Data Analyst,OPay,Fintech,Abuja,Mid Level,Full-Time,301000,"SQL, Tableau, Excel, Python",466,142,30.5
+NJ-5239,2024-05-30,31,Business Analyst,Jumia Nigeria,E-commerce,Kano,Entry Level,Full-Time,268000,"Power BI, Stakeholder Management, Jira, SQL",517,94,18.2
+NJ-5240,2024-03-21,101,UI/UX Designer,Cowrywise,Fintech,Ibadan,Entry Level,Contract,356000,"Prototyping, Figma, Sketch, User Research",532,66,12.4
+NJ-5241,2024-04-08,83,Product Manager,Interswitch,Fintech,Abuja,Mid Level,Full-Time,404000,"User Research, Jira, SQL",1782,100,5.6
+NJ-5242,2024-02-17,134,Machine Learning Engineer,FairMoney,Fintech,Enugu,Manager,Hybrid,291000,"TensorFlow, MLOps, SQL, Python",1338,235,17.6
+NJ-5243,2024-04-14,77,Marketing Analyst,Paystack,Fintech,Remote,Mid Level,Full-Time,272000,"Meta Ads, Power BI",2064,217,10.5
+NJ-5244,2024-03-11,111,Sales Executive,Cowrywise,Fintech,Port Harcourt,Entry Level,Contract,599000,"Negotiation, CRM",970,280,28.9
+NJ-5245,2024-03-09,113,Product Manager,Airtel Nigeria,Telecom,Remote,Mid Level,Remote,460000,"User Research, Agile, SQL, Product Strategy",2274,192,8.4
+NJ-5246,2024-01-09,173,Financial Analyst,Paystack,Fintech,Remote,Senior Level,Contract,423000,"Financial Modelling, SQL",1892,139,7.3
+NJ-5247,2024-06-05,25,UI/UX Designer,Andela,Tech,Port Harcourt,Senior Level,Full-Time,324000,"Prototyping, Sketch",1803,89,4.9
+NJ-5248,2024-03-23,99,Marketing Analyst,MTN Nigeria,Telecom,Remote,Entry Level,Full-Time,231000,"Excel, Power BI, Meta Ads, Google Analytics",1248,153,12.3
+NJ-5249,2024-03-11,111,Marketing Analyst,GTBank,Banking,Remote,Mid Level,Hybrid,250000,"Meta Ads, Google Analytics",569,184,32.3
+NJ-5250,2024-06-09,21,Cybersecurity Analyst,MTN Nigeria,Telecom,Abuja,Entry Level,Full-Time,330000,"Compliance, ISO 27001, SIEM, Network Security",1746,197,11.3
+NJ-5251,2024-03-24,98,Machine Learning Engineer,Andela,Tech,Enugu,Senior Level,Remote,411000,"PyTorch, SQL, TensorFlow, MLOps",2433,6,0.2
+NJ-5252,2024-04-19,72,Cybersecurity Analyst,Andela,Tech,Enugu,Manager,Contract,566000,"SIEM, Compliance, ISO 27001",917,258,28.1
+NJ-5253,2024-01-12,170,Product Manager,Konga,E-commerce,Remote,Entry Level,Contract,268000,"Product Strategy, SQL, User Research, Agile",457,122,26.7
+NJ-5254,2024-02-10,141,Data Analyst,Interswitch,Fintech,Remote,Entry Level,Full-Time,262000,"SQL, Power BI",1172,52,4.4
+NJ-5255,2024-06-09,21,HR Manager,Jumia Nigeria,E-commerce,Kano,Entry Level,Contract,540000,"HR Software, Recruitment",1301,376,28.9
+NJ-5256,2024-02-03,148,Sales Executive,Zenith Bank,Banking,Port Harcourt,Senior Level,Remote,201000,"Salesforce, CRM",2481,120,4.8
+NJ-5257,2024-02-28,123,Financial Analyst,Cowrywise,Fintech,Lagos,Entry Level,Full-Time,263000,"Financial Modelling, Bloomberg, Excel",1619,50,3.1
+NJ-5258,2024-05-15,46,Sales Executive,Interswitch,Fintech,Lagos,Mid Level,Remote,272000,"Excel, Communication, CRM",2357,9,0.4
+NJ-5259,2024-02-25,126,Marketing Analyst,Airtel Nigeria,Telecom,Port Harcourt,Mid Level,Full-Time,592000,"Meta Ads, Power BI",405,30,7.4
+NJ-5260,2024-06-14,16,Business Analyst,Interswitch,Fintech,Ibadan,Senior Level,Full-Time,725000,"SQL, Jira, Stakeholder Management",395,36,9.1
+NJ-5261,2024-05-12,49,Financial Analyst,OPay,Fintech,Ibadan,Senior Level,Full-Time,562000,"SQL, Financial Modelling",2137,101,4.7
+NJ-5262,2024-05-07,54,Sales Executive,Sterling Bank,Banking,Kano,Mid Level,Remote,325000,"Salesforce, CRM, Communication",2482,41,1.7
+NJ-5263,2024-01-19,163,Financial Analyst,Flutterwave,Fintech,Kano,Manager,Full-Time,498000,"SQL, Financial Modelling, Bloomberg",118,9,7.6
+NJ-5264,2024-01-22,160,Data Analyst,GTBank,Banking,Abuja,Entry Level,Full-Time,254000,"Power BI, Excel, SQL, Tableau",2247,280,12.5
+NJ-5265,2024-04-10,81,Marketing Analyst,MTN Nigeria,Telecom,Kano,Entry Level,Full-Time,307000,"Power BI, Excel",2452,329,13.4
+NJ-5266,2024-04-21,70,Project Manager,Andela,Tech,Kano,Senior Level,Remote,325000,"Agile, PMP",525,121,23.0
+NJ-5267,2024-02-05,146,Marketing Analyst,OPay,Fintech,Lagos,Mid Level,Remote,588000,"Google Analytics, Power BI",96,10,10.4
+NJ-5268,2024-03-09,113,Machine Learning Engineer,Jumia Nigeria,E-commerce,Ibadan,Mid Level,Remote,336000,"PyTorch, TensorFlow",533,12,2.3
+NJ-5269,2024-01-15,167,UI/UX Designer,PiggyVest,Fintech,Kano,Mid Level,Full-Time,502000,"Figma, User Research, Adobe XD, Sketch",2096,295,14.1
+NJ-5270,2024-01-12,170,Business Analyst,Jumia Nigeria,E-commerce,Abuja,Entry Level,Full-Time,170000,"Jira, Excel",100,12,12.0
+NJ-5271,2024-02-27,124,Data Analyst,TeamApt,Fintech,Kano,Mid Level,Full-Time,544000,"Tableau, Excel",1368,132,9.6
+NJ-5272,2024-04-12,79,DevOps Engineer,Konga,E-commerce,Kano,Senior Level,Contract,263000,"Docker, Kubernetes, Linux, AWS",332,64,19.3
+NJ-5273,2024-03-15,107,Cybersecurity Analyst,Access Bank,Banking,Remote,Senior Level,Full-Time,490000,"SIEM, Python, ISO 27001",2359,160,6.8
+NJ-5274,2024-02-08,143,Sales Executive,OPay,Fintech,Abuja,Mid Level,Contract,459000,"Communication, Excel",76,18,23.7
+NJ-5275,2024-06-17,13,Data Analyst,Zenith Bank,Banking,Ibadan,Mid Level,Remote,530000,"Power BI, Python",1591,382,24.0
+NJ-5276,2024-03-12,110,Sales Executive,Access Bank,Banking,Lagos,Entry Level,Hybrid,420000,"CRM, Excel, Negotiation",431,16,3.7
+NJ-5277,2024-02-04,147,Cloud Engineer,Zenith Bank,Banking,Remote,Mid Level,Remote,395000,"AWS, Docker, GCP",1665,43,2.6
+NJ-5278,2024-06-28,2,Marketing Analyst,Moniepoint,Fintech,Lagos,Mid Level,Hybrid,324000,"Excel, Power BI, SQL",1386,167,12.0
+NJ-5279,2024-02-12,139,Machine Learning Engineer,GTBank,Banking,Abuja,Entry Level,Full-Time,507000,"TensorFlow, Python",1891,243,12.9
+NJ-5280,2024-01-31,151,UI/UX Designer,PiggyVest,Fintech,Lagos,Mid Level,Hybrid,309000,"Sketch, User Research, Adobe XD",420,45,10.7
+NJ-5281,2024-03-04,118,Project Manager,Access Bank,Banking,Remote,Senior Level,Contract,313000,"Agile, PMP, MS Project",1507,207,13.7
+NJ-5282,2024-05-22,39,Financial Analyst,Paystack,Fintech,Enugu,Entry Level,Remote,291000,"Bloomberg, Power BI",2303,132,5.7
+NJ-5283,2024-02-20,131,Data Scientist,Cowrywise,Fintech,Lagos,Senior Level,Full-Time,706000,"Machine Learning, Statistics",1690,195,11.5
+NJ-5284,2024-06-14,16,HR Manager,Andela,Tech,Ibadan,Mid Level,Hybrid,239000,"HR Software, Excel",1866,70,3.8
+NJ-5285,2024-04-07,84,Data Scientist,Konga,E-commerce,Lagos,Entry Level,Full-Time,244000,"TensorFlow, Statistics, Machine Learning, Python",1797,93,5.2
+NJ-5286,2024-06-14,16,UI/UX Designer,Dangote Group,Manufacturing,Abuja,Entry Level,Full-Time,278000,"Prototyping, Adobe XD",1258,260,20.7
+NJ-5287,2024-05-19,42,DevOps Engineer,FairMoney,Fintech,Port Harcourt,Entry Level,Full-Time,272000,"Kubernetes, Linux, AWS",129,29,22.5
+NJ-5288,2024-01-07,175,Project Manager,Jumia Nigeria,E-commerce,Port Harcourt,Mid Level,Full-Time,497000,"MS Project, Risk Management, Agile, PMP",1356,310,22.9
+NJ-5289,2024-03-04,118,Software Engineer,Flutterwave,Fintech,Remote,Senior Level,Full-Time,897000,"React, JavaScript, Python, Docker",1037,141,13.6
+NJ-5290,2024-05-31,30,Financial Analyst,Paystack,Fintech,Remote,Manager,Full-Time,404000,"Financial Modelling, Power BI, Excel",1352,382,28.3
+NJ-5291,2024-02-14,137,Sales Executive,Jumia Nigeria,E-commerce,Ibadan,Entry Level,Remote,498000,"Excel, Communication, Salesforce, Negotiation",2058,24,1.2
+NJ-5292,2024-02-03,148,Data Scientist,Paystack,Fintech,Abuja,Mid Level,Full-Time,651000,"SQL, Machine Learning",1445,372,25.7
+NJ-5293,2024-01-19,163,Business Analyst,Konga,E-commerce,Lagos,Entry Level,Contract,177000,"Jira, Power BI",1580,365,23.1
+NJ-5294,2024-06-15,15,HR Manager,Sterling Bank,Banking,Ibadan,Entry Level,Full-Time,272000,"Recruitment, Training",1349,94,7.0
+NJ-5295,2024-04-06,85,Sales Executive,FairMoney,Fintech,Enugu,Senior Level,Contract,387000,"Communication, Excel",1306,380,29.1
+NJ-5296,2024-06-05,25,Sales Executive,Access Bank,Banking,Abuja,Entry Level,Full-Time,568000,"Salesforce, CRM, Communication, Excel",954,294,30.8
+NJ-5297,2024-06-20,10,Data Scientist,TeamApt,Fintech,Abuja,Mid Level,Full-Time,582000,"Machine Learning, Python, SQL",1425,233,16.4
+NJ-5298,2024-04-08,83,Data Analyst,GTBank,Banking,Abuja,Entry Level,Full-Time,217000,"Python, Tableau",1844,380,20.6
+NJ-5299,2024-06-15,15,DevOps Engineer,Airtel Nigeria,Telecom,Port Harcourt,Mid Level,Full-Time,486000,"Docker, CI/CD, AWS",973,88,9.0
+NJ-5300,2024-02-13,138,Machine Learning Engineer,Andela,Tech,Remote,Senior Level,Full-Time,367000,"Python, SQL, TensorFlow",1587,87,5.5
+NJ-5301,2024-04-20,71,Sales Executive,Andela,Tech,Ibadan,Manager,Hybrid,377000,"Communication, Salesforce, Negotiation, CRM",725,160,22.1
+NJ-5302,2024-03-13,109,Cloud Engineer,PiggyVest,Fintech,Abuja,Entry Level,Full-Time,300000,"Docker, GCP, Terraform",1268,126,9.9
+NJ-5303,2024-04-19,72,Data Scientist,Paystack,Fintech,Port Harcourt,Mid Level,Remote,481000,"SQL, Python",408,80,19.6
+NJ-5304,2024-03-19,103,Cybersecurity Analyst,OPay,Fintech,Port Harcourt,Entry Level,Full-Time,290000,"Python, SIEM, Network Security, Compliance",1678,246,14.7
+NJ-5305,2024-01-12,170,Machine Learning Engineer,GTBank,Banking,Lagos,Mid Level,Full-Time,395000,"PyTorch, TensorFlow, MLOps",1128,230,20.4
+NJ-5306,2024-05-18,43,Machine Learning Engineer,GTBank,Banking,Abuja,Senior Level,Contract,279000,"Python, SQL, PyTorch, TensorFlow",1745,392,22.5
+NJ-5307,2024-03-01,121,Marketing Analyst,Zenith Bank,Banking,Ibadan,Entry Level,Full-Time,474000,"Power BI, Meta Ads, Excel",2000,158,7.9
+NJ-5308,2024-02-14,137,Data Scientist,Sterling Bank,Banking,Remote,Senior Level,Contract,1172000,"Statistics, Machine Learning, Python, TensorFlow",734,59,8.0
+NJ-5309,2024-03-07,115,Project Manager,Dangote Group,Manufacturing,Abuja,Entry Level,Full-Time,558000,"Agile, Stakeholder Mgmt, MS Project",1359,377,27.7
+NJ-5310,2024-06-28,2,Cloud Engineer,Andela,Tech,Lagos,Mid Level,Full-Time,371000,"Docker, Terraform, AWS",2456,272,11.1
+NJ-5311,2024-03-14,108,Project Manager,PiggyVest,Fintech,Lagos,Mid Level,Full-Time,508000,"PMP, Stakeholder Mgmt, MS Project, Risk Management",2243,181,8.1
+NJ-5312,2024-04-13,78,Cloud Engineer,PiggyVest,Fintech,Kano,Mid Level,Full-Time,519000,"AWS, Azure, Terraform",639,163,25.5
+NJ-5313,2024-03-09,113,Marketing Analyst,Sterling Bank,Banking,Lagos,Mid Level,Remote,562000,"Google Analytics, Meta Ads",1575,15,1.0
+NJ-5314,2024-04-23,68,UI/UX Designer,Access Bank,Banking,Kano,Entry Level,Full-Time,565000,"Figma, Adobe XD, Prototyping, User Research",1364,142,10.4
+NJ-5315,2024-05-11,50,Sales Executive,PiggyVest,Fintech,Ibadan,Mid Level,Full-Time,311000,"Salesforce, Negotiation, CRM",701,21,3.0
+NJ-5316,2024-02-21,130,Product Manager,Carbon,Fintech,Port Harcourt,Entry Level,Remote,498000,"Jira, User Research",286,36,12.6
+NJ-5317,2024-02-01,150,Data Analyst,Cowrywise,Fintech,Lagos,Manager,Remote,1187000,"Excel, Tableau, Power BI",175,20,11.4
+NJ-5318,2024-03-07,115,UI/UX Designer,TeamApt,Fintech,Ibadan,Mid Level,Hybrid,449000,"Prototyping, Sketch, Adobe XD, Figma",420,77,18.3
+NJ-5319,2024-03-09,113,Data Analyst,Sterling Bank,Banking,Lagos,Entry Level,Contract,206000,"SQL, Tableau",1727,267,15.5
+NJ-5320,2024-06-13,17,Data Analyst,Flutterwave,Fintech,Port Harcourt,Manager,Contract,909000,"Power BI, Tableau",1177,221,18.8
+NJ-5321,2024-01-27,155,Cloud Engineer,Sterling Bank,Banking,Remote,Mid Level,Full-Time,445000,"Docker, Terraform, GCP",80,21,26.2
+NJ-5322,2024-03-11,111,HR Manager,Jumia Nigeria,E-commerce,Ibadan,Mid Level,Contract,356000,"HR Software, Recruitment, Training, Excel",1381,146,10.6
+NJ-5323,2024-01-07,175,Product Manager,Access Bank,Banking,Abuja,Entry Level,Remote,230000,"Product Strategy, SQL, User Research, Agile",2087,156,7.5
+NJ-5324,2024-06-24,6,Product Manager,PiggyVest,Fintech,Port Harcourt,Mid Level,Full-Time,571000,"Jira, SQL, Product Strategy, Agile",2239,331,14.8
+NJ-5325,2024-04-30,61,Project Manager,TeamApt,Fintech,Enugu,Mid Level,Full-Time,289000,"Stakeholder Mgmt, Agile, Risk Management, PMP",574,71,12.4
+NJ-5326,2024-03-19,103,Sales Executive,FairMoney,Fintech,Remote,Manager,Hybrid,376000,"CRM, Excel, Salesforce, Communication",1772,174,9.8
+NJ-5327,2024-04-30,61,UI/UX Designer,GTBank,Banking,Ibadan,Entry Level,Remote,447000,"Prototyping, Figma",846,261,30.9
+NJ-5328,2024-04-14,77,Data Scientist,Sterling Bank,Banking,Ibadan,Entry Level,Full-Time,240000,"Machine Learning, SQL",2382,239,10.0
+NJ-5329,2024-01-15,167,Business Analyst,Konga,E-commerce,Remote,Senior Level,Remote,756000,"SQL, Power BI, Stakeholder Management",69,19,27.5
+NJ-5330,2024-04-21,70,Product Manager,Dangote Group,Manufacturing,Remote,Senior Level,Contract,283000,"Agile, Jira, SQL",1808,211,11.7
+NJ-5331,2024-02-18,133,DevOps Engineer,TeamApt,Fintech,Port Harcourt,Entry Level,Contract,583000,"Docker, AWS, CI/CD",123,5,4.1
+NJ-5332,2024-02-12,139,HR Manager,Zenith Bank,Banking,Abuja,Senior Level,Full-Time,268000,"Recruitment, Labour Law",317,10,3.2
+NJ-5333,2024-04-01,90,Product Manager,Access Bank,Banking,Port Harcourt,Senior Level,Contract,377000,"Jira, SQL, User Research",821,89,10.8
+NJ-5334,2024-02-01,150,Cloud Engineer,Sterling Bank,Banking,Lagos,Entry Level,Remote,269000,"AWS, Azure",1551,369,23.8
+NJ-5335,2024-06-16,14,HR Manager,Paystack,Fintech,Port Harcourt,Senior Level,Full-Time,480000,"HR Software, Training, Labour Law, Recruitment",130,8,6.2
+NJ-5336,2024-06-24,6,Sales Executive,Interswitch,Fintech,Port Harcourt,Mid Level,Full-Time,333000,"Excel, Communication, Negotiation",88,14,15.9
+NJ-5337,2024-05-10,51,DevOps Engineer,Interswitch,Fintech,Enugu,Mid Level,Contract,567000,"CI/CD, Docker",532,77,14.5
+NJ-5338,2024-03-16,106,Data Scientist,Interswitch,Fintech,Port Harcourt,Entry Level,Full-Time,269000,"Machine Learning, SQL, TensorFlow, Statistics",706,15,2.1
+NJ-5339,2024-01-29,153,Financial Analyst,TeamApt,Fintech,Abuja,Senior Level,Full-Time,323000,"Excel, Power BI",2401,347,14.5
+NJ-5340,2024-04-26,65,Machine Learning Engineer,MTN Nigeria,Telecom,Lagos,Senior Level,Full-Time,579000,"PyTorch, TensorFlow",1262,140,11.1
+NJ-5341,2024-01-30,152,Machine Learning Engineer,Paystack,Fintech,Lagos,Senior Level,Remote,352000,"PyTorch, MLOps, SQL",439,16,3.6
+NJ-5342,2024-01-24,158,Data Analyst,MTN Nigeria,Telecom,Enugu,Mid Level,Full-Time,534000,"Tableau, Power BI, Excel",1576,180,11.4
+NJ-5343,2024-02-12,139,Business Analyst,Interswitch,Fintech,Port Harcourt,Mid Level,Full-Time,499000,"Stakeholder Management, Jira, Power BI",513,38,7.4
+NJ-5344,2024-06-05,25,Sales Executive,Paystack,Fintech,Remote,Entry Level,Full-Time,510000,"Communication, Salesforce, CRM",1605,188,11.7
+NJ-5345,2024-04-22,69,Marketing Analyst,Flutterwave,Fintech,Remote,Senior Level,Remote,269000,"Meta Ads, Google Analytics, SQL",238,13,5.5
+NJ-5346,2024-05-12,49,Product Manager,Konga,E-commerce,Lagos,Senior Level,Contract,590000,"User Research, Jira, SQL, Product Strategy",2192,357,16.3
+NJ-5347,2024-06-05,25,Sales Executive,OPay,Fintech,Lagos,Mid Level,Remote,453000,"Salesforce, Excel, Negotiation",273,6,2.2
+NJ-5348,2024-03-02,120,HR Manager,Airtel Nigeria,Telecom,Ibadan,Senior Level,Remote,287000,"Recruitment, Labour Law",1405,147,10.5
+NJ-5349,2024-04-23,68,Data Analyst,Carbon,Fintech,Abuja,Mid Level,Full-Time,514000,"Python, Excel",2397,234,9.8
+NJ-5350,2024-01-10,172,Data Scientist,TeamApt,Fintech,Port Harcourt,Mid Level,Hybrid,409000,"TensorFlow, Statistics",2332,286,12.3
+NJ-5351,2024-03-28,94,Data Analyst,Andela,Tech,Remote,Mid Level,Contract,380000,"Tableau, SQL, Power BI, Excel",1538,32,2.1
+NJ-5352,2024-01-30,152,Cybersecurity Analyst,Zenith Bank,Banking,Remote,Mid Level,Contract,525000,"Compliance, Python, ISO 27001, Network Security",449,61,13.6
+NJ-5353,2024-01-12,170,Data Analyst,Konga,E-commerce,Kano,Senior Level,Hybrid,703000,"Tableau, Power BI, Excel, Python",722,131,18.1
+NJ-5354,2024-03-27,95,Business Analyst,PiggyVest,Fintech,Lagos,Entry Level,Full-Time,172000,"SQL, Stakeholder Management, Excel",491,111,22.6
+NJ-5355,2024-05-15,46,Data Analyst,Moniepoint,Fintech,Lagos,Senior Level,Full-Time,895000,"Tableau, SQL, Excel, Python",248,75,30.2
+NJ-5356,2024-01-27,155,Cloud Engineer,PiggyVest,Fintech,Remote,Mid Level,Hybrid,293000,"Docker, Azure, GCP, AWS",1636,341,20.8
+NJ-5357,2024-03-16,106,Marketing Analyst,OPay,Fintech,Kano,Mid Level,Full-Time,519000,"SQL, Excel, Power BI, Meta Ads",1904,73,3.8
+NJ-5358,2024-02-21,130,Business Analyst,PiggyVest,Fintech,Ibadan,Senior Level,Remote,657000,"Jira, Power BI, Stakeholder Management, Excel",908,153,16.9
+NJ-5359,2024-03-31,91,HR Manager,Jumia Nigeria,E-commerce,Enugu,Entry Level,Remote,293000,"Training, Labour Law, Recruitment, HR Software",2353,250,10.6
+NJ-5360,2024-01-28,154,Marketing Analyst,Moniepoint,Fintech,Enugu,Senior Level,Contract,480000,"Meta Ads, Google Analytics, Excel",153,29,19.0
+NJ-5361,2024-06-25,5,Business Analyst,Paystack,Fintech,Enugu,Entry Level,Full-Time,182000,"Power BI, SQL, Excel",1258,109,8.7
+NJ-5362,2024-03-01,121,Project Manager,FairMoney,Fintech,Lagos,Mid Level,Full-Time,523000,"Stakeholder Mgmt, Agile, MS Project, Risk Management",2142,361,16.9
+NJ-5363,2024-03-05,117,Product Manager,Paystack,Fintech,Port Harcourt,Mid Level,Hybrid,559000,"User Research, Agile, Product Strategy",881,231,26.2
+NJ-5364,2024-03-16,106,Cybersecurity Analyst,Zenith Bank,Banking,Enugu,Senior Level,Contract,596000,"ISO 27001, Network Security, Python, SIEM",1888,95,5.0
+NJ-5365,2024-05-22,39,HR Manager,Andela,Tech,Abuja,Manager,Remote,263000,"HR Software, Recruitment, Excel",1132,71,6.3
+NJ-5366,2024-06-01,29,Business Analyst,Moniepoint,Fintech,Remote,Entry Level,Full-Time,181000,"SQL, Power BI",258,85,32.9
+NJ-5367,2024-05-09,52,Marketing Analyst,Access Bank,Banking,Port Harcourt,Senior Level,Contract,238000,"Excel, SQL, Google Analytics, Power BI",702,111,15.8
+NJ-5368,2024-02-25,126,Financial Analyst,FairMoney,Fintech,Port Harcourt,Entry Level,Full-Time,312000,"SQL, Power BI, Financial Modelling, Bloomberg",2222,248,11.2
+NJ-5369,2024-04-07,84,Financial Analyst,Flutterwave,Fintech,Lagos,Senior Level,Full-Time,537000,"Power BI, Financial Modelling, Excel, Bloomberg",514,103,20.0
+NJ-5370,2024-03-16,106,Product Manager,FairMoney,Fintech,Enugu,Entry Level,Hybrid,397000,"User Research, Product Strategy, Jira, Agile",838,169,20.2
+NJ-5371,2024-06-24,6,Financial Analyst,Andela,Tech,Lagos,Entry Level,Hybrid,482000,"Excel, Power BI, Bloomberg, SQL",1787,58,3.2
+NJ-5372,2024-04-27,64,Software Engineer,FairMoney,Fintech,Remote,Senior Level,Hybrid,1056000,"Python, JavaScript, Docker",1408,24,1.7
+NJ-5373,2024-04-25,66,Data Scientist,Andela,Tech,Lagos,Entry Level,Full-Time,218000,"Machine Learning, SQL, Statistics, TensorFlow",1706,226,13.2
+NJ-5374,2024-06-28,2,UI/UX Designer,Flutterwave,Fintech,Port Harcourt,Senior Level,Contract,536000,"Prototyping, Figma, Sketch, User Research",347,50,14.4
+NJ-5375,2024-04-07,84,Cloud Engineer,Carbon,Fintech,Lagos,Entry Level,Contract,518000,"GCP, Terraform",1668,343,20.6
+NJ-5376,2024-01-03,179,Data Analyst,TeamApt,Fintech,Abuja,Mid Level,Full-Time,402000,"Power BI, SQL, Excel, Tableau",2317,289,12.5
+NJ-5377,2024-04-15,76,Business Analyst,Interswitch,Fintech,Lagos,Entry Level,Contract,162000,"SQL, Power BI, Excel",2149,77,3.6
+NJ-5378,2024-05-20,41,Business Analyst,Airtel Nigeria,Telecom,Abuja,Mid Level,Full-Time,310000,"Jira, Excel",1939,335,17.3
+NJ-5379,2024-02-02,149,Financial Analyst,Andela,Tech,Kano,Senior Level,Full-Time,304000,"Power BI, Bloomberg, Financial Modelling, SQL",1010,56,5.5
+NJ-5380,2024-05-29,32,Product Manager,OPay,Fintech,Lagos,Manager,Full-Time,436000,"User Research, SQL, Product Strategy",674,149,22.1
+NJ-5381,2024-06-13,17,Marketing Analyst,Jumia Nigeria,E-commerce,Remote,Mid Level,Full-Time,203000,"SQL, Power BI, Excel",1836,146,8.0
+NJ-5382,2024-05-04,57,Cybersecurity Analyst,Jumia Nigeria,E-commerce,Abuja,Senior Level,Full-Time,452000,"Compliance, Python, Network Security",2309,60,2.6
+NJ-5383,2024-01-20,162,Business Analyst,OPay,Fintech,Lagos,Senior Level,Remote,573000,"SQL, Power BI, Stakeholder Management, Excel",126,37,29.4
+NJ-5384,2024-05-19,42,HR Manager,Flutterwave,Fintech,Remote,Mid Level,Full-Time,509000,"HR Software, Labour Law",2260,246,10.9
+NJ-5385,2024-04-11,80,HR Manager,MTN Nigeria,Telecom,Kano,Mid Level,Remote,509000,"Labour Law, Excel, Recruitment, HR Software",1540,262,17.0
+NJ-5386,2024-05-24,37,Data Analyst,Zenith Bank,Banking,Remote,Manager,Hybrid,1074000,"SQL, Excel, Python, Power BI",2367,342,14.4
+NJ-5387,2024-01-17,165,Cybersecurity Analyst,MTN Nigeria,Telecom,Enugu,Senior Level,Hybrid,221000,"Compliance, Network Security",1132,194,17.1
+NJ-5388,2024-01-11,171,Software Engineer,Paystack,Fintech,Enugu,Entry Level,Hybrid,275000,"Node.js, Docker, Python",1377,57,4.1
+NJ-5389,2024-04-03,88,Sales Executive,Carbon,Fintech,Enugu,Senior Level,Remote,338000,"Communication, Excel, Salesforce, Negotiation",2457,339,13.8
+NJ-5390,2024-05-03,58,Cloud Engineer,Andela,Tech,Ibadan,Entry Level,Hybrid,317000,"Terraform, GCP, Azure, Docker",77,21,27.3
+NJ-5391,2024-02-10,141,Cloud Engineer,MTN Nigeria,Telecom,Port Harcourt,Entry Level,Full-Time,537000,"Azure, Docker, AWS",1533,313,20.4
+NJ-5392,2024-05-02,59,Sales Executive,Interswitch,Fintech,Enugu,Entry Level,Remote,578000,"Salesforce, Communication",913,87,9.5
+NJ-5393,2024-05-26,35,HR Manager,PiggyVest,Fintech,Lagos,Entry Level,Full-Time,511000,"Excel, HR Software",651,19,2.9
+NJ-5394,2024-04-24,67,Business Analyst,GTBank,Banking,Abuja,Mid Level,Full-Time,428000,"Excel, Power BI, Jira, Stakeholder Management",1980,251,12.7
+NJ-5395,2024-02-12,139,Business Analyst,Zenith Bank,Banking,Remote,Mid Level,Full-Time,433000,"Jira, Power BI",1453,237,16.3
+NJ-5396,2024-02-08,143,Marketing Analyst,Moniepoint,Fintech,Lagos,Entry Level,Full-Time,257000,"SQL, Meta Ads",444,50,11.3
+NJ-5397,2024-06-17,13,Machine Learning Engineer,OPay,Fintech,Ibadan,Entry Level,Remote,464000,"Python, MLOps",583,159,27.3
+NJ-5398,2024-05-03,58,Financial Analyst,Flutterwave,Fintech,Remote,Senior Level,Full-Time,421000,"Excel, Bloomberg, Power BI",1611,184,11.4
+NJ-5399,2024-03-06,116,Marketing Analyst,Moniepoint,Fintech,Lagos,Mid Level,Full-Time,322000,"Excel, Meta Ads",824,7,0.8
+NJ-5400,2024-01-28,154,Sales Executive,Flutterwave,Fintech,Ibadan,Mid Level,Contract,397000,"Excel, Negotiation, Communication, Salesforce",683,114,16.7
+NJ-5401,2024-04-11,80,HR Manager,Moniepoint,Fintech,Kano,Entry Level,Contract,496000,"Training, Labour Law, Recruitment",884,216,24.4
+NJ-5402,2024-04-11,80,Financial Analyst,FairMoney,Fintech,Port Harcourt,Entry Level,Contract,454000,"SQL, Power BI, Bloomberg",615,173,28.1
+NJ-5403,2024-03-27,95,Data Scientist,Zenith Bank,Banking,Port Harcourt,Senior Level,Hybrid,753000,"Statistics, TensorFlow",2305,319,13.8
+NJ-5404,2024-01-23,159,Sales Executive,Paystack,Fintech,Abuja,Mid Level,Contract,248000,"Salesforce, Communication",312,38,12.2
+NJ-5405,2024-02-14,137,Software Engineer,Jumia Nigeria,E-commerce,Lagos,Mid Level,Remote,560000,"Docker, React, Node.js, Python",2074,229,11.0
+NJ-5406,2024-06-06,24,Data Analyst,Dangote Group,Manufacturing,Remote,Senior Level,Remote,700000,"Python, SQL",744,177,23.8
+NJ-5407,2024-04-11,80,Data Analyst,Jumia Nigeria,E-commerce,Abuja,Senior Level,Hybrid,596000,"Excel, Power BI, Tableau",1710,305,17.8
+NJ-5408,2024-02-27,124,Software Engineer,Carbon,Fintech,Lagos,Senior Level,Full-Time,697000,"React, Docker, JavaScript, Node.js",846,237,28.0
+NJ-5409,2024-05-08,53,Cloud Engineer,Sterling Bank,Banking,Ibadan,Entry Level,Full-Time,465000,"Docker, AWS",1255,179,14.3
+NJ-5410,2024-05-03,58,Data Scientist,Carbon,Fintech,Kano,Senior Level,Remote,1001000,"TensorFlow, Statistics, SQL",1046,178,17.0
+NJ-5411,2024-04-07,84,Project Manager,Cowrywise,Fintech,Enugu,Mid Level,Contract,214000,"PMP, MS Project, Stakeholder Mgmt",952,122,12.8
+NJ-5412,2024-04-12,79,Project Manager,Konga,E-commerce,Port Harcourt,Manager,Contract,205000,"MS Project, Agile, Risk Management, PMP",1450,43,3.0
+NJ-5413,2024-02-21,130,Financial Analyst,Airtel Nigeria,Telecom,Port Harcourt,Mid Level,Full-Time,501000,"Financial Modelling, Power BI, Bloomberg",1011,128,12.7
+NJ-5414,2024-01-21,161,Cybersecurity Analyst,GTBank,Banking,Abuja,Entry Level,Remote,524000,"Network Security, SIEM, Compliance",2067,319,15.4
+NJ-5415,2024-02-16,135,Data Analyst,FairMoney,Fintech,Lagos,Senior Level,Full-Time,715000,"Tableau, Power BI, SQL",2143,148,6.9
+NJ-5416,2024-03-29,93,DevOps Engineer,Zenith Bank,Banking,Remote,Mid Level,Full-Time,422000,"Linux, Docker, AWS",1662,356,21.4
+NJ-5417,2024-02-23,128,Project Manager,Airtel Nigeria,Telecom,Port Harcourt,Manager,Contract,441000,"PMP, Stakeholder Mgmt, MS Project",1604,302,18.8
+NJ-5418,2024-06-05,25,Data Scientist,Konga,E-commerce,Kano,Mid Level,Full-Time,688000,"Machine Learning, SQL, Statistics",1455,192,13.2
+NJ-5419,2024-02-16,135,Business Analyst,TeamApt,Fintech,Port Harcourt,Entry Level,Remote,238000,"Stakeholder Management, Power BI, SQL",2390,72,3.0
+NJ-5420,2024-02-08,143,Marketing Analyst,Zenith Bank,Banking,Remote,Entry Level,Full-Time,324000,"Meta Ads, Power BI, Google Analytics, Excel",1987,9,0.5
+NJ-5421,2024-05-23,38,Business Analyst,PiggyVest,Fintech,Port Harcourt,Entry Level,Remote,276000,"Power BI, Stakeholder Management, SQL, Jira",2375,29,1.2
+NJ-5422,2024-03-26,96,DevOps Engineer,Interswitch,Fintech,Enugu,Entry Level,Full-Time,333000,"Docker, CI/CD, AWS",1114,189,17.0
+NJ-5423,2024-06-04,26,UI/UX Designer,FairMoney,Fintech,Ibadan,Manager,Full-Time,210000,"Figma, Sketch, User Research",864,280,32.4
+NJ-5424,2024-04-28,63,Business Analyst,Access Bank,Banking,Kano,Mid Level,Contract,483000,"Stakeholder Management, Excel, SQL, Power BI",643,47,7.3
+NJ-5425,2024-02-28,123,HR Manager,Konga,E-commerce,Port Harcourt,Mid Level,Contract,237000,"Excel, Labour Law",1334,167,12.5
+NJ-5426,2024-02-12,139,HR Manager,Access Bank,Banking,Enugu,Entry Level,Contract,342000,"Labour Law, Recruitment, Excel",803,16,2.0
+NJ-5427,2024-01-27,155,Business Analyst,Zenith Bank,Banking,Enugu,Entry Level,Remote,161000,"SQL, Stakeholder Management",441,21,4.8
+NJ-5428,2024-06-07,23,Cloud Engineer,TeamApt,Fintech,Ibadan,Entry Level,Remote,475000,"AWS, GCP",686,26,3.8
+NJ-5429,2024-01-08,174,HR Manager,Sterling Bank,Banking,Kano,Entry Level,Remote,432000,"Excel, Training, Labour Law, HR Software",193,47,24.4
+NJ-5430,2024-06-27,3,UI/UX Designer,Konga,E-commerce,Remote,Mid Level,Hybrid,483000,"Prototyping, User Research, Figma",2258,95,4.2
+NJ-5431,2024-05-03,58,Marketing Analyst,OPay,Fintech,Port Harcourt,Mid Level,Contract,496000,"Power BI, Excel, SQL",2260,121,5.4
+NJ-5432,2024-02-04,147,Project Manager,Andela,Tech,Port Harcourt,Mid Level,Full-Time,282000,"PMP, Stakeholder Mgmt, MS Project",1458,151,10.4
+NJ-5433,2024-03-15,107,Machine Learning Engineer,FairMoney,Fintech,Lagos,Senior Level,Full-Time,596000,"PyTorch, Python, TensorFlow",2495,123,4.9
+NJ-5434,2024-06-14,16,Project Manager,Flutterwave,Fintech,Ibadan,Mid Level,Full-Time,494000,"Risk Management, Agile, PMP",1646,198,12.0
+NJ-5435,2024-02-18,133,Software Engineer,GTBank,Banking,Lagos,Mid Level,Full-Time,493000,"Docker, React, JavaScript",330,28,8.5
+NJ-5436,2024-01-05,177,Business Analyst,Access Bank,Banking,Lagos,Mid Level,Contract,351000,"Jira, Stakeholder Management, Excel, SQL",673,17,2.5
+NJ-5437,2024-02-08,143,Financial Analyst,Flutterwave,Fintech,Abuja,Manager,Full-Time,266000,"Bloomberg, Excel, Power BI, SQL",110,36,32.7
+NJ-5438,2024-02-07,144,Software Engineer,Konga,E-commerce,Port Harcourt,Mid Level,Remote,545000,"Python, React, Docker",279,39,14.0
+NJ-5439,2024-03-04,118,Project Manager,Sterling Bank,Banking,Lagos,Mid Level,Full-Time,331000,"PMP, Stakeholder Mgmt, MS Project",1626,399,24.5
+NJ-5440,2024-05-01,60,Machine Learning Engineer,Zenith Bank,Banking,Enugu,Manager,Full-Time,586000,"SQL, TensorFlow",1643,353,21.5
+NJ-5441,2024-02-20,131,Product Manager,Konga,E-commerce,Abuja,Mid Level,Full-Time,488000,"Agile, SQL, Jira, Product Strategy",1526,31,2.0
+NJ-5442,2024-04-11,80,Cybersecurity Analyst,Dangote Group,Manufacturing,Lagos,Entry Level,Full-Time,208000,"Python, SIEM",1045,9,0.9
+NJ-5443,2024-05-07,54,Data Analyst,Moniepoint,Fintech,Remote,Senior Level,Contract,631000,"Python, SQL, Tableau",424,91,21.5
+NJ-5444,2024-02-29,122,Cloud Engineer,Paystack,Fintech,Lagos,Mid Level,Full-Time,481000,"Azure, Terraform",1347,290,21.5
+NJ-5445,2024-03-05,117,Project Manager,Jumia Nigeria,E-commerce,Remote,Senior Level,Remote,211000,"Risk Management, MS Project, Stakeholder Mgmt, PMP",211,67,31.8
+NJ-5446,2024-03-11,111,Sales Executive,Cowrywise,Fintech,Ibadan,Entry Level,Contract,299000,"Excel, Negotiation, Communication, Salesforce",2321,87,3.7
+NJ-5447,2024-05-09,52,Data Scientist,Carbon,Fintech,Abuja,Mid Level,Remote,684000,"TensorFlow, Python, SQL",1602,380,23.7
+NJ-5448,2024-05-14,47,Business Analyst,Flutterwave,Fintech,Ibadan,Senior Level,Remote,625000,"Excel, Stakeholder Management, Jira",2087,397,19.0
+NJ-5449,2024-01-12,170,Financial Analyst,MTN Nigeria,Telecom,Ibadan,Entry Level,Full-Time,369000,"Excel, Power BI",581,50,8.6
+NJ-5450,2024-01-13,169,Cybersecurity Analyst,Paystack,Fintech,Abuja,Entry Level,Full-Time,217000,"Compliance, ISO 27001, Python, Network Security",1550,118,7.6
+NJ-5451,2024-04-02,89,Marketing Analyst,Andela,Tech,Lagos,Manager,Full-Time,458000,"Meta Ads, Google Analytics",2335,385,16.5
+NJ-5452,2024-01-19,163,Cloud Engineer,PiggyVest,Fintech,Remote,Mid Level,Remote,523000,"Docker, AWS, GCP",1294,44,3.4
+NJ-5453,2024-05-25,36,Software Engineer,Carbon,Fintech,Lagos,Entry Level,Full-Time,281000,"JavaScript, Docker",782,217,27.7
+NJ-5454,2024-05-20,41,Sales Executive,Interswitch,Fintech,Remote,Mid Level,Full-Time,441000,"Salesforce, CRM, Communication, Negotiation",1694,263,15.5
+NJ-5455,2024-04-15,76,UI/UX Designer,Airtel Nigeria,Telecom,Ibadan,Manager,Full-Time,385000,"Prototyping, Sketch, Adobe XD",1813,376,20.7
+NJ-5456,2024-04-11,80,UI/UX Designer,OPay,Fintech,Abuja,Mid Level,Full-Time,488000,"Sketch, Prototyping, Adobe XD, User Research",50,16,32.0
+NJ-5457,2024-02-24,127,Data Analyst,Access Bank,Banking,Ibadan,Entry Level,Full-Time,229000,"Power BI, SQL",1339,16,1.2
+NJ-5458,2024-04-27,64,Project Manager,GTBank,Banking,Ibadan,Mid Level,Contract,500000,"PMP, Stakeholder Mgmt",1506,84,5.6
+NJ-5459,2024-02-25,126,Business Analyst,GTBank,Banking,Kano,Senior Level,Full-Time,634000,"Excel, Stakeholder Management, Power BI",366,97,26.5
+NJ-5460,2024-01-21,161,UI/UX Designer,TeamApt,Fintech,Abuja,Mid Level,Remote,568000,"Figma, Sketch, Prototyping, Adobe XD",279,47,16.8
+NJ-5461,2024-01-14,168,UI/UX Designer,PiggyVest,Fintech,Port Harcourt,Manager,Full-Time,319000,"Prototyping, Figma, Sketch, Adobe XD",1298,273,21.0
+NJ-5462,2024-06-21,9,Data Analyst,Konga,E-commerce,Ibadan,Mid Level,Full-Time,483000,"SQL, Python",1659,233,14.0
+NJ-5463,2024-01-22,160,Project Manager,OPay,Fintech,Ibadan,Mid Level,Full-Time,352000,"Agile, Stakeholder Mgmt, Risk Management",1999,297,14.9
+NJ-5464,2024-05-23,38,Sales Executive,Paystack,Fintech,Ibadan,Mid Level,Full-Time,463000,"Excel, Communication, Salesforce",861,254,29.5
+NJ-5465,2024-03-09,113,DevOps Engineer,Moniepoint,Fintech,Abuja,Mid Level,Hybrid,475000,"Kubernetes, Docker",1811,170,9.4
+NJ-5466,2024-06-01,29,HR Manager,Moniepoint,Fintech,Lagos,Entry Level,Full-Time,392000,"Excel, Labour Law, Training",149,24,16.1
+NJ-5467,2024-06-24,6,Business Analyst,Jumia Nigeria,E-commerce,Ibadan,Senior Level,Remote,576000,"Excel, SQL, Jira",1581,84,5.3
+NJ-5468,2024-03-28,94,Project Manager,Andela,Tech,Lagos,Senior Level,Full-Time,526000,"MS Project, PMP",505,83,16.4
+NJ-5469,2024-05-20,41,Machine Learning Engineer,TeamApt,Fintech,Lagos,Mid Level,Remote,311000,"SQL, PyTorch",2028,323,15.9
+NJ-5470,2024-01-16,166,Sales Executive,MTN Nigeria,Telecom,Enugu,Senior Level,Full-Time,506000,"Communication, CRM, Excel, Salesforce",1213,107,8.8
+NJ-5471,2024-06-18,12,Project Manager,OPay,Fintech,Kano,Entry Level,Contract,204000,"Risk Management, MS Project",1525,60,3.9
+NJ-5472,2024-02-17,134,Data Analyst,Access Bank,Banking,Remote,Senior Level,Full-Time,750000,"Python, Power BI, SQL, Tableau",864,261,30.2
+NJ-5473,2024-02-10,141,Machine Learning Engineer,FairMoney,Fintech,Enugu,Entry Level,Full-Time,478000,"PyTorch, MLOps, TensorFlow",125,27,21.6
+NJ-5474,2024-01-08,174,HR Manager,Jumia Nigeria,E-commerce,Kano,Mid Level,Full-Time,463000,"HR Software, Labour Law, Excel",2323,148,6.4
+NJ-5475,2024-05-26,35,Software Engineer,MTN Nigeria,Telecom,Kano,Senior Level,Contract,696000,"Node.js, JavaScript, Docker, Python",675,114,16.9
+NJ-5476,2024-02-05,146,Product Manager,OPay,Fintech,Kano,Mid Level,Full-Time,542000,"User Research, Jira",1315,357,27.1
+NJ-5477,2024-05-22,39,Sales Executive,Carbon,Fintech,Abuja,Mid Level,Hybrid,276000,"Communication, Excel, Salesforce, CRM",2233,373,16.7
+NJ-5478,2024-04-23,68,Data Scientist,Airtel Nigeria,Telecom,Kano,Senior Level,Full-Time,715000,"TensorFlow, Statistics, Machine Learning",1171,82,7.0
+NJ-5479,2024-02-29,122,Project Manager,Dangote Group,Manufacturing,Lagos,Entry Level,Full-Time,521000,"MS Project, Agile, Stakeholder Mgmt, PMP",156,27,17.3
+NJ-5480,2024-05-01,60,Data Scientist,TeamApt,Fintech,Abuja,Mid Level,Contract,596000,"TensorFlow, Statistics",613,46,7.5
+NJ-5481,2024-01-17,165,Software Engineer,Zenith Bank,Banking,Lagos,Mid Level,Hybrid,491000,"JavaScript, Docker, Python",775,242,31.2
+NJ-5482,2024-04-07,84,Machine Learning Engineer,OPay,Fintech,Port Harcourt,Senior Level,Remote,329000,"MLOps, Python, PyTorch",1331,206,15.5
+NJ-5483,2024-04-25,66,Marketing Analyst,Moniepoint,Fintech,Ibadan,Mid Level,Contract,569000,"Power BI, Google Analytics",1921,26,1.4
+NJ-5484,2024-04-22,69,Cloud Engineer,Zenith Bank,Banking,Ibadan,Mid Level,Hybrid,221000,"Terraform, AWS, Docker, Azure",1680,160,9.5
+NJ-5485,2024-01-24,158,Project Manager,Access Bank,Banking,Port Harcourt,Entry Level,Full-Time,229000,"Stakeholder Mgmt, Agile, Risk Management, MS Project",2100,62,3.0
+NJ-5486,2024-05-31,30,Business Analyst,Moniepoint,Fintech,Enugu,Mid Level,Full-Time,365000,"Excel, SQL, Stakeholder Management",877,237,27.0
+NJ-5487,2024-01-30,152,Data Scientist,GTBank,Banking,Kano,Senior Level,Hybrid,1118000,"Python, Statistics",1890,329,17.4
+NJ-5488,2024-01-12,170,UI/UX Designer,Andela,Tech,Ibadan,Senior Level,Remote,468000,"Adobe XD, User Research, Sketch, Prototyping",749,238,31.8
+NJ-5489,2024-03-19,103,UI/UX Designer,Moniepoint,Fintech,Remote,Senior Level,Full-Time,276000,"Figma, User Research",1317,378,28.7
+NJ-5490,2024-01-04,178,Project Manager,Cowrywise,Fintech,Kano,Mid Level,Full-Time,269000,"PMP, MS Project",1928,259,13.4
+NJ-5491,2024-04-26,65,Cybersecurity Analyst,TeamApt,Fintech,Ibadan,Senior Level,Contract,459000,"Network Security, Compliance",1729,231,13.4
+NJ-5492,2024-02-07,144,Data Scientist,OPay,Fintech,Ibadan,Entry Level,Remote,273000,"Statistics, Machine Learning, Python, SQL",275,88,32.0
+NJ-5493,2024-01-28,154,UI/UX Designer,Paystack,Fintech,Abuja,Senior Level,Contract,516000,"Sketch, Figma, User Research",1757,96,5.5
+NJ-5494,2024-01-10,172,Business Analyst,Access Bank,Banking,Ibadan,Senior Level,Contract,795000,"Stakeholder Management, Power BI",431,81,18.8
+NJ-5495,2024-02-04,147,UI/UX Designer,Jumia Nigeria,E-commerce,Port Harcourt,Senior Level,Remote,489000,"Sketch, User Research",549,182,33.2
+NJ-5496,2024-01-28,154,Cybersecurity Analyst,GTBank,Banking,Kano,Mid Level,Contract,565000,"ISO 27001, SIEM",2390,378,15.8
+NJ-5497,2024-05-14,47,HR Manager,Carbon,Fintech,Lagos,Mid Level,Contract,571000,"Recruitment, Labour Law, Excel",2405,324,13.5
+NJ-5498,2024-02-29,122,UI/UX Designer,MTN Nigeria,Telecom,Ibadan,Mid Level,Contract,531000,"User Research, Adobe XD, Sketch",1239,104,8.4
+NJ-5499,2024-04-15,76,Data Analyst,Interswitch,Fintech,Lagos,Mid Level,Remote,493000,"Tableau, Excel",236,47,19.9
+NJ-5500,2024-03-17,105,UI/UX Designer,FairMoney,Fintech,Remote,Mid Level,Full-Time,305000,"Sketch, Prototyping, Figma, Adobe XD",2125,286,13.5
+NJ-5501,2024-03-25,97,UI/UX Designer,Flutterwave,Fintech,Lagos,Senior Level,Full-Time,580000,"Prototyping, Figma, User Research, Sketch",1434,349,24.3
+NJ-5502,2024-01-15,167,Machine Learning Engineer,TeamApt,Fintech,Remote,Entry Level,Full-Time,281000,"MLOps, PyTorch, TensorFlow, SQL",2184,158,7.2
+NJ-5503,2024-03-12,110,Marketing Analyst,Konga,E-commerce,Ibadan,Mid Level,Full-Time,559000,"Excel, Google Analytics, Meta Ads",177,26,14.7
+NJ-5504,2024-01-09,173,DevOps Engineer,FairMoney,Fintech,Remote,Entry Level,Contract,298000,"Docker, AWS, CI/CD, Kubernetes",1162,216,18.6
+NJ-5505,2024-02-14,137,Data Scientist,TeamApt,Fintech,Abuja,Mid Level,Remote,559000,"Statistics, SQL",509,100,19.6
+NJ-5506,2024-02-18,133,Project Manager,Paystack,Fintech,Remote,Entry Level,Full-Time,465000,"Risk Management, Agile",1443,252,17.5
+NJ-5507,2024-04-27,64,Sales Executive,Carbon,Fintech,Kano,Senior Level,Full-Time,252000,"Excel, Communication, Negotiation, CRM",1637,370,22.6
+NJ-5508,2024-01-27,155,Cybersecurity Analyst,Carbon,Fintech,Lagos,Entry Level,Hybrid,560000,"SIEM, Python, Network Security, ISO 27001",2182,397,18.2
+NJ-5509,2024-03-11,111,HR Manager,Access Bank,Banking,Lagos,Mid Level,Full-Time,310000,"Excel, Training, Recruitment",2230,168,7.5
+NJ-5510,2024-02-22,129,Project Manager,Cowrywise,Fintech,Enugu,Entry Level,Full-Time,343000,"PMP, Stakeholder Mgmt",2272,184,8.1
+NJ-5511,2024-06-05,25,Financial Analyst,Konga,E-commerce,Kano,Entry Level,Remote,349000,"Financial Modelling, Power BI, Excel, Bloomberg",1437,281,19.6
+NJ-5512,2024-01-23,159,Machine Learning Engineer,Paystack,Fintech,Abuja,Entry Level,Hybrid,226000,"MLOps, Python",1796,205,11.4
+NJ-5513,2024-06-20,10,Business Analyst,OPay,Fintech,Ibadan,Mid Level,Contract,397000,"Power BI, Jira, SQL, Excel",2235,45,2.0
+NJ-5514,2024-06-24,6,Cloud Engineer,Cowrywise,Fintech,Ibadan,Entry Level,Remote,566000,"AWS, Terraform, Azure",1956,245,12.5
+NJ-5515,2024-04-26,65,Software Engineer,Zenith Bank,Banking,Abuja,Senior Level,Contract,841000,"JavaScript, React, Docker",2046,20,1.0
+NJ-5516,2024-01-27,155,Data Scientist,TeamApt,Fintech,Lagos,Mid Level,Full-Time,490000,"SQL, Machine Learning, Statistics",1711,370,21.6
+NJ-5517,2024-03-02,120,Project Manager,Interswitch,Fintech,Kano,Mid Level,Full-Time,358000,"Risk Management, Stakeholder Mgmt, MS Project, Agile",1048,285,27.2
+NJ-5518,2024-06-26,4,Business Analyst,TeamApt,Fintech,Port Harcourt,Entry Level,Full-Time,253000,"Jira, Power BI, Stakeholder Management",1017,93,9.1
+NJ-5519,2024-03-24,98,HR Manager,Andela,Tech,Enugu,Manager,Contract,455000,"Training, Recruitment",2323,54,2.3
+NJ-5520,2024-03-24,98,Cybersecurity Analyst,Cowrywise,Fintech,Abuja,Mid Level,Full-Time,514000,"ISO 27001, Compliance",2074,335,16.2
+NJ-5521,2024-04-25,66,HR Manager,Paystack,Fintech,Lagos,Entry Level,Full-Time,504000,"HR Software, Excel, Labour Law, Training",2226,154,6.9
+NJ-5522,2024-03-29,93,DevOps Engineer,OPay,Fintech,Ibadan,Mid Level,Full-Time,366000,"Linux, AWS, Kubernetes",415,7,1.7
+NJ-5523,2024-05-23,38,Marketing Analyst,Carbon,Fintech,Port Harcourt,Senior Level,Remote,233000,"Power BI, Google Analytics, Meta Ads",1521,61,4.0
+NJ-5524,2024-04-07,84,Cybersecurity Analyst,Access Bank,Banking,Remote,Entry Level,Full-Time,509000,"Python, Compliance, Network Security",1832,284,15.5
+NJ-5525,2024-02-02,149,Software Engineer,Airtel Nigeria,Telecom,Port Harcourt,Entry Level,Contract,274000,"JavaScript, React, Node.js",600,7,1.2
+NJ-5526,2024-06-13,17,Data Scientist,Flutterwave,Fintech,Abuja,Senior Level,Full-Time,929000,"Python, Machine Learning",1753,238,13.6
+NJ-5527,2024-02-17,134,Cloud Engineer,OPay,Fintech,Port Harcourt,Mid Level,Full-Time,422000,"Terraform, Docker, Azure, AWS",1789,314,17.6
+NJ-5528,2024-01-10,172,Data Analyst,Moniepoint,Fintech,Port Harcourt,Senior Level,Full-Time,813000,"Excel, Power BI, Python",2377,252,10.6
+NJ-5529,2024-04-29,62,Sales Executive,Jumia Nigeria,E-commerce,Lagos,Mid Level,Hybrid,242000,"Communication, Negotiation",2167,45,2.1
+NJ-5530,2024-03-28,94,Financial Analyst,OPay,Fintech,Lagos,Entry Level,Contract,548000,"Excel, SQL, Bloomberg, Power BI",2241,10,0.4
+NJ-5531,2024-02-12,139,Machine Learning Engineer,Cowrywise,Fintech,Ibadan,Manager,Contract,374000,"PyTorch, SQL, TensorFlow",194,49,25.3
+NJ-5532,2024-05-26,35,Cloud Engineer,OPay,Fintech,Enugu,Mid Level,Remote,337000,"Terraform, Azure",261,42,16.1
+NJ-5533,2024-02-03,148,Project Manager,OPay,Fintech,Lagos,Entry Level,Full-Time,465000,"MS Project, Stakeholder Mgmt",1200,145,12.1
+NJ-5534,2024-03-07,115,Cybersecurity Analyst,GTBank,Banking,Lagos,Senior Level,Contract,510000,"Network Security, Compliance, ISO 27001, SIEM",1017,253,24.9
+NJ-5535,2024-03-01,121,Business Analyst,Carbon,Fintech,Remote,Entry Level,Hybrid,178000,"SQL, Stakeholder Management, Jira, Power BI",1852,376,20.3
+NJ-5536,2024-04-28,63,HR Manager,Airtel Nigeria,Telecom,Abuja,Mid Level,Remote,228000,"Labour Law, HR Software, Recruitment, Training",1683,248,14.7
+NJ-5537,2024-02-07,144,Product Manager,TeamApt,Fintech,Enugu,Manager,Hybrid,323000,"Product Strategy, User Research, Jira",2222,227,10.2
+NJ-5538,2024-04-20,71,Data Analyst,Access Bank,Banking,Remote,Mid Level,Contract,439000,"Python, Tableau, Power BI, SQL",1166,176,15.1
+NJ-5539,2024-03-27,95,Product Manager,GTBank,Banking,Remote,Entry Level,Contract,405000,"Jira, User Research, SQL",786,165,21.0
+NJ-5540,2024-06-24,6,Financial Analyst,Flutterwave,Fintech,Enugu,Entry Level,Full-Time,416000,"Power BI, Excel",1876,184,9.8
+NJ-5541,2024-06-02,28,Software Engineer,Access Bank,Banking,Kano,Entry Level,Full-Time,204000,"Docker, JavaScript",548,35,6.4
+NJ-5542,2024-03-05,117,Data Scientist,OPay,Fintech,Abuja,Mid Level,Remote,697000,"Python, Machine Learning",1256,244,19.4
+NJ-5543,2024-03-11,111,HR Manager,Andela,Tech,Enugu,Mid Level,Hybrid,424000,"Labour Law, Training, HR Software, Recruitment",305,53,17.4
+NJ-5544,2024-06-05,25,DevOps Engineer,Konga,E-commerce,Lagos,Entry Level,Remote,293000,"Docker, CI/CD, Linux",1658,96,5.8
+NJ-5545,2024-01-27,155,HR Manager,TeamApt,Fintech,Lagos,Entry Level,Remote,314000,"HR Software, Recruitment, Labour Law, Excel",192,9,4.7
+NJ-5546,2024-06-19,11,Data Scientist,Moniepoint,Fintech,Enugu,Entry Level,Full-Time,330000,"Python, Statistics",1649,141,8.6
+NJ-5547,2024-01-18,164,Business Analyst,Konga,E-commerce,Port Harcourt,Mid Level,Contract,482000,"Stakeholder Management, Jira, SQL",2262,120,5.3
+NJ-5548,2024-04-12,79,Data Analyst,Sterling Bank,Banking,Enugu,Senior Level,Full-Time,847000,"Power BI, Tableau, Excel, SQL",276,85,30.8
+NJ-5549,2024-05-21,40,HR Manager,Andela,Tech,Kano,Mid Level,Hybrid,242000,"Labour Law, Excel, HR Software",211,54,25.6
+NJ-5550,2024-02-18,133,HR Manager,Dangote Group,Manufacturing,Kano,Senior Level,Remote,531000,"Labour Law, Recruitment, HR Software, Excel",623,14,2.2
+NJ-5551,2024-05-07,54,Software Engineer,Flutterwave,Fintech,Enugu,Manager,Full-Time,1508000,"Docker, React",2237,235,10.5
+NJ-5552,2024-06-19,11,Data Analyst,Paystack,Fintech,Kano,Entry Level,Remote,161000,"Python, SQL, Power BI",2192,239,10.9
+NJ-5553,2024-06-16,14,HR Manager,FairMoney,Fintech,Abuja,Senior Level,Full-Time,238000,"Excel, Recruitment",128,35,27.3
+NJ-5554,2024-01-25,157,Cloud Engineer,OPay,Fintech,Lagos,Entry Level,Contract,208000,"AWS, GCP",1918,317,16.5
+NJ-5555,2024-04-19,72,Business Analyst,Moniepoint,Fintech,Lagos,Senior Level,Full-Time,761000,"Jira, SQL, Excel, Power BI",1431,382,26.7
+NJ-5556,2024-01-12,170,HR Manager,Sterling Bank,Banking,Kano,Entry Level,Contract,486000,"Labour Law, Excel",2479,93,3.8
+NJ-5557,2024-05-28,33,UI/UX Designer,Andela,Tech,Lagos,Entry Level,Remote,288000,"Sketch, Adobe XD, User Research, Figma",216,22,10.2
+NJ-5558,2024-02-15,136,Data Scientist,OPay,Fintech,Port Harcourt,Senior Level,Full-Time,955000,"Python, Statistics",415,77,18.6
+NJ-5559,2024-06-05,25,DevOps Engineer,TeamApt,Fintech,Enugu,Entry Level,Full-Time,342000,"CI/CD, Linux, Docker, AWS",204,28,13.7
+NJ-5560,2024-03-01,121,Sales Executive,TeamApt,Fintech,Ibadan,Manager,Contract,358000,"Salesforce, CRM, Negotiation",836,65,7.8
+NJ-5561,2024-03-11,111,Financial Analyst,Interswitch,Fintech,Ibadan,Mid Level,Remote,483000,"Financial Modelling, Bloomberg, SQL, Excel",267,29,10.9
+NJ-5562,2024-01-14,168,Data Scientist,MTN Nigeria,Telecom,Enugu,Senior Level,Hybrid,961000,"Machine Learning, Python",1541,150,9.7
+NJ-5563,2024-05-17,44,Software Engineer,PiggyVest,Fintech,Kano,Mid Level,Remote,588000,"Python, Docker",770,45,5.8
+NJ-5564,2024-06-22,8,Project Manager,Flutterwave,Fintech,Port Harcourt,Mid Level,Full-Time,323000,"Risk Management, MS Project, Agile, PMP",1384,122,8.8
+NJ-5565,2024-01-19,163,Project Manager,Interswitch,Fintech,Kano,Entry Level,Full-Time,416000,"Risk Management, Agile",1979,304,15.4
+NJ-5566,2024-02-04,147,Machine Learning Engineer,Paystack,Fintech,Port Harcourt,Entry Level,Hybrid,439000,"MLOps, PyTorch",1924,373,19.4
+NJ-5567,2024-01-29,153,Software Engineer,Jumia Nigeria,E-commerce,Kano,Entry Level,Full-Time,329000,"React, JavaScript",1956,239,12.2
+NJ-5568,2024-05-27,34,DevOps Engineer,Airtel Nigeria,Telecom,Remote,Mid Level,Remote,516000,"Linux, Kubernetes",2314,122,5.3
+NJ-5569,2024-04-19,72,Data Scientist,PiggyVest,Fintech,Remote,Mid Level,Remote,513000,"TensorFlow, Statistics, Machine Learning, Python",1060,131,12.4
+NJ-5570,2024-04-30,61,UI/UX Designer,PiggyVest,Fintech,Ibadan,Entry Level,Hybrid,278000,"Figma, User Research, Prototyping, Sketch",2115,22,1.0
+NJ-5571,2024-05-22,39,DevOps Engineer,Carbon,Fintech,Port Harcourt,Mid Level,Remote,251000,"CI/CD, Kubernetes, Docker",100,27,27.0
+NJ-5572,2024-06-20,10,Sales Executive,PiggyVest,Fintech,Abuja,Entry Level,Full-Time,540000,"CRM, Salesforce",1298,87,6.7
+NJ-5573,2024-04-04,87,Sales Executive,Cowrywise,Fintech,Remote,Mid Level,Contract,438000,"Excel, Salesforce, CRM",1951,365,18.7
+NJ-5574,2024-04-19,72,HR Manager,Flutterwave,Fintech,Remote,Mid Level,Full-Time,562000,"Training, HR Software, Excel",1155,362,31.3
+NJ-5575,2024-01-14,168,Marketing Analyst,FairMoney,Fintech,Ibadan,Senior Level,Remote,242000,"Excel, Google Analytics, Power BI, SQL",504,103,20.4
+NJ-5576,2024-03-02,120,UI/UX Designer,Cowrywise,Fintech,Ibadan,Entry Level,Full-Time,540000,"Figma, Adobe XD, Prototyping, User Research",2260,63,2.8
+NJ-5577,2024-03-31,91,HR Manager,TeamApt,Fintech,Enugu,Manager,Contract,568000,"Excel, Labour Law",1145,262,22.9
+NJ-5578,2024-05-16,45,HR Manager,PiggyVest,Fintech,Kano,Entry Level,Full-Time,437000,"Training, HR Software, Excel",2232,154,6.9
+NJ-5579,2024-01-21,161,Machine Learning Engineer,OPay,Fintech,Kano,Senior Level,Hybrid,234000,"MLOps, Python",1650,96,5.8
+NJ-5580,2024-06-09,21,Product Manager,Andela,Tech,Lagos,Entry Level,Full-Time,278000,"Jira, User Research, SQL",142,23,16.2
+NJ-5581,2024-01-06,176,DevOps Engineer,FairMoney,Fintech,Abuja,Mid Level,Full-Time,587000,"Docker, AWS, Linux, CI/CD",1001,271,27.1
+NJ-5582,2024-03-18,104,HR Manager,Konga,E-commerce,Port Harcourt,Mid Level,Contract,371000,"Training, Recruitment, Excel",2373,72,3.0
+NJ-5583,2024-03-13,109,Cloud Engineer,Access Bank,Banking,Abuja,Senior Level,Full-Time,395000,"AWS, Azure, Terraform",1917,90,4.7
+NJ-5584,2024-01-11,171,Marketing Analyst,Airtel Nigeria,Telecom,Enugu,Mid Level,Full-Time,292000,"SQL, Power BI, Google Analytics, Excel",1346,299,22.2
+NJ-5585,2024-02-07,144,Business Analyst,Cowrywise,Fintech,Kano,Mid Level,Full-Time,465000,"Power BI, Jira",1577,234,14.8
+NJ-5586,2024-02-09,142,Financial Analyst,Airtel Nigeria,Telecom,Ibadan,Mid Level,Hybrid,412000,"Financial Modelling, Bloomberg, Power BI",67,22,32.8
+NJ-5587,2024-05-02,59,Financial Analyst,Konga,E-commerce,Enugu,Senior Level,Full-Time,352000,"Financial Modelling, Bloomberg, Power BI, Excel",214,22,10.3
+NJ-5588,2024-01-15,167,HR Manager,FairMoney,Fintech,Lagos,Mid Level,Full-Time,316000,"Labour Law, HR Software, Excel",849,274,32.3
+NJ-5589,2024-03-22,100,Software Engineer,GTBank,Banking,Abuja,Entry Level,Contract,297000,"Python, Node.js, Docker, JavaScript",2145,33,1.5
+NJ-5590,2024-03-29,93,Cloud Engineer,Jumia Nigeria,E-commerce,Port Harcourt,Entry Level,Remote,394000,"GCP, AWS, Azure",1489,162,10.9
+NJ-5591,2024-04-18,73,Machine Learning Engineer,FairMoney,Fintech,Lagos,Entry Level,Remote,589000,"MLOps, PyTorch, Python",1746,76,4.4
+NJ-5592,2024-01-23,159,Cybersecurity Analyst,Moniepoint,Fintech,Ibadan,Entry Level,Full-Time,449000,"Python, SIEM, ISO 27001, Network Security",77,18,23.4
+NJ-5593,2024-04-07,84,HR Manager,GTBank,Banking,Port Harcourt,Entry Level,Full-Time,498000,"Excel, Training",1235,288,23.3
+NJ-5594,2024-01-07,175,Machine Learning Engineer,Paystack,Fintech,Remote,Senior Level,Remote,359000,"SQL, MLOps, Python",60,9,15.0
+NJ-5595,2024-06-25,5,Product Manager,Access Bank,Banking,Enugu,Senior Level,Full-Time,543000,"SQL, Product Strategy, Agile, Jira",1052,19,1.8
+NJ-5596,2024-04-21,70,Data Scientist,GTBank,Banking,Port Harcourt,Manager,Full-Time,1982000,"Statistics, TensorFlow, SQL",1106,326,29.5
+NJ-5597,2024-02-07,144,HR Manager,TeamApt,Fintech,Enugu,Senior Level,Full-Time,584000,"HR Software, Labour Law, Training, Recruitment",1359,241,17.7
+NJ-5598,2024-05-15,46,Cloud Engineer,MTN Nigeria,Telecom,Kano,Entry Level,Full-Time,420000,"GCP, AWS, Azure, Docker",364,70,19.2
+NJ-5599,2024-06-24,6,Software Engineer,Airtel Nigeria,Telecom,Remote,Entry Level,Remote,323000,"React, Docker, JavaScript",1534,54,3.5
+NJ-5600,2024-03-28,94,Financial Analyst,Moniepoint,Fintech,Kano,Senior Level,Full-Time,472000,"SQL, Bloomberg, Financial Modelling",717,31,4.3
+NJ-5601,2024-01-20,162,Software Engineer,MTN Nigeria,Telecom,Ibadan,Entry Level,Full-Time,326000,"Docker, Python, JavaScript, React",527,38,7.2
+NJ-5602,2024-03-18,104,Cloud Engineer,Flutterwave,Fintech,Port Harcourt,Mid Level,Contract,273000,"Docker, GCP, AWS",167,52,31.1
+NJ-5603,2024-02-23,128,Cybersecurity Analyst,Interswitch,Fintech,Abuja,Entry Level,Contract,561000,"Python, Network Security",583,25,4.3
+NJ-5604,2024-01-09,173,DevOps Engineer,Interswitch,Fintech,Lagos,Entry Level,Full-Time,426000,"Kubernetes, Docker",2153,308,14.3
+NJ-5605,2024-05-30,31,Data Analyst,TeamApt,Fintech,Lagos,Manager,Full-Time,1216000,"Python, Tableau, Excel, Power BI",869,99,11.4
+NJ-5606,2024-05-09,52,HR Manager,Jumia Nigeria,E-commerce,Lagos,Entry Level,Remote,345000,"Labour Law, Training, HR Software, Recruitment",2385,39,1.6
+NJ-5607,2024-01-26,156,Data Scientist,Moniepoint,Fintech,Remote,Entry Level,Full-Time,250000,"Machine Learning, Python, SQL",926,263,28.4
+NJ-5608,2024-04-07,84,Cybersecurity Analyst,TeamApt,Fintech,Kano,Senior Level,Full-Time,553000,"Network Security, Python",1787,114,6.4
+NJ-5609,2024-04-02,89,Financial Analyst,Zenith Bank,Banking,Port Harcourt,Entry Level,Hybrid,265000,"Excel, Financial Modelling, Bloomberg",1230,290,23.6
+NJ-5610,2024-04-23,68,Sales Executive,Paystack,Fintech,Lagos,Mid Level,Full-Time,349000,"Communication, Negotiation, Salesforce",975,288,29.5
+NJ-5611,2024-06-21,9,DevOps Engineer,Access Bank,Banking,Remote,Mid Level,Remote,449000,"AWS, Kubernetes, Docker, CI/CD",480,106,22.1
+NJ-5612,2024-02-13,138,Machine Learning Engineer,Carbon,Fintech,Enugu,Senior Level,Full-Time,407000,"SQL, Python, PyTorch",315,51,16.2
+NJ-5613,2024-03-12,110,Software Engineer,Konga,E-commerce,Abuja,Mid Level,Hybrid,414000,"Node.js, Docker",2433,308,12.7
+NJ-5614,2024-04-26,65,Product Manager,Sterling Bank,Banking,Kano,Mid Level,Contract,412000,"User Research, SQL, Agile",492,36,7.3
+NJ-5615,2024-05-07,54,Product Manager,TeamApt,Fintech,Port Harcourt,Entry Level,Hybrid,216000,"Agile, User Research",159,16,10.1
+NJ-5616,2024-04-29,62,DevOps Engineer,OPay,Fintech,Enugu,Mid Level,Full-Time,527000,"Docker, CI/CD",877,155,17.7
+NJ-5617,2024-04-08,83,HR Manager,TeamApt,Fintech,Port Harcourt,Mid Level,Contract,483000,"HR Software, Training, Excel, Recruitment",1893,166,8.8
+NJ-5618,2024-02-04,147,Cybersecurity Analyst,Sterling Bank,Banking,Port Harcourt,Mid Level,Full-Time,492000,"Python, Network Security, Compliance, ISO 27001",1329,371,27.9
+NJ-5619,2024-05-09,52,DevOps Engineer,TeamApt,Fintech,Remote,Entry Level,Contract,546000,"Linux, CI/CD, Kubernetes, Docker",278,55,19.8
+NJ-5620,2024-05-31,30,Product Manager,TeamApt,Fintech,Ibadan,Manager,Contract,385000,"SQL, Agile, Product Strategy",234,21,9.0
+NJ-5621,2024-03-29,93,Cybersecurity Analyst,Jumia Nigeria,E-commerce,Kano,Senior Level,Contract,528000,"Compliance, SIEM, Network Security",1513,215,14.2
+NJ-5622,2024-03-27,95,UI/UX Designer,Paystack,Fintech,Enugu,Entry Level,Full-Time,364000,"Figma, Prototyping, Adobe XD, User Research",745,10,1.3
+NJ-5623,2024-05-30,31,Financial Analyst,Konga,E-commerce,Lagos,Mid Level,Remote,498000,"Bloomberg, SQL, Excel, Financial Modelling",141,25,17.7
+NJ-5624,2024-05-07,54,DevOps Engineer,Moniepoint,Fintech,Port Harcourt,Mid Level,Full-Time,456000,"Kubernetes, AWS",2109,396,18.8
+NJ-5625,2024-05-17,44,HR Manager,Konga,E-commerce,Abuja,Mid Level,Full-Time,429000,"Recruitment, HR Software",926,152,16.4
+NJ-5626,2024-03-10,112,Product Manager,Paystack,Fintech,Kano,Manager,Full-Time,318000,"Agile, User Research, SQL, Jira",325,77,23.7
+NJ-5627,2024-02-21,130,Project Manager,Carbon,Fintech,Port Harcourt,Mid Level,Full-Time,240000,"MS Project, Stakeholder Mgmt, Agile, Risk Management",1747,210,12.0
+NJ-5628,2024-05-27,34,Product Manager,OPay,Fintech,Ibadan,Mid Level,Remote,295000,"User Research, Jira",2094,114,5.4
+NJ-5629,2024-02-21,130,HR Manager,Cowrywise,Fintech,Kano,Manager,Contract,522000,"Training, HR Software, Labour Law",1542,241,15.6
+NJ-5630,2024-02-22,129,Business Analyst,Zenith Bank,Banking,Abuja,Senior Level,Remote,728000,"Power BI, Excel, Jira",1739,141,8.1
+NJ-5631,2024-02-19,132,Cybersecurity Analyst,Access Bank,Banking,Enugu,Entry Level,Contract,324000,"Network Security, SIEM, Compliance",163,20,12.3
+NJ-5632,2024-02-04,147,Project Manager,Access Bank,Banking,Port Harcourt,Mid Level,Hybrid,421000,"PMP, Agile, Stakeholder Mgmt, Risk Management",169,21,12.4
+NJ-5633,2024-03-21,101,Project Manager,GTBank,Banking,Enugu,Mid Level,Contract,222000,"Risk Management, PMP, Stakeholder Mgmt, MS Project",1270,37,2.9
+NJ-5634,2024-05-13,48,Cloud Engineer,PiggyVest,Fintech,Kano,Senior Level,Remote,408000,"Azure, Docker, AWS, GCP",2427,273,11.2
+NJ-5635,2024-03-01,121,Product Manager,TeamApt,Fintech,Lagos,Entry Level,Full-Time,364000,"User Research, Product Strategy, SQL",1782,116,6.5
+NJ-5636,2024-05-16,45,Business Analyst,Interswitch,Fintech,Abuja,Entry Level,Full-Time,247000,"Jira, Excel, SQL",1584,363,22.9
+NJ-5637,2024-04-04,87,Data Scientist,Konga,E-commerce,Ibadan,Mid Level,Contract,546000,"SQL, TensorFlow",1312,15,1.1
+NJ-5638,2024-03-20,102,HR Manager,OPay,Fintech,Lagos,Senior Level,Contract,229000,"Excel, Labour Law, Recruitment, Training",1536,355,23.1
+NJ-5639,2024-03-01,121,Data Scientist,FairMoney,Fintech,Remote,Entry Level,Full-Time,202000,"SQL, Statistics, Python",1268,112,8.8
+NJ-5640,2024-05-05,56,Cybersecurity Analyst,Airtel Nigeria,Telecom,Port Harcourt,Mid Level,Remote,538000,"SIEM, Python, ISO 27001",1979,382,19.3
+NJ-5641,2024-03-31,91,DevOps Engineer,Konga,E-commerce,Enugu,Mid Level,Hybrid,253000,"AWS, Docker",1773,313,17.7
+NJ-5642,2024-06-13,17,Sales Executive,FairMoney,Fintech,Enugu,Mid Level,Contract,599000,"Excel, Salesforce",607,5,0.8
+NJ-5643,2024-06-01,29,DevOps Engineer,Dangote Group,Manufacturing,Enugu,Mid Level,Contract,258000,"Kubernetes, Linux",1730,168,9.7
+NJ-5644,2024-04-16,75,Machine Learning Engineer,TeamApt,Fintech,Remote,Senior Level,Full-Time,560000,"PyTorch, SQL, Python, MLOps",1555,98,6.3
+NJ-5645,2024-02-20,131,DevOps Engineer,Sterling Bank,Banking,Remote,Senior Level,Full-Time,212000,"Linux, Kubernetes, Docker, CI/CD",1122,364,32.4
+NJ-5646,2024-02-13,138,Cybersecurity Analyst,Airtel Nigeria,Telecom,Lagos,Mid Level,Full-Time,336000,"SIEM, Python",2373,65,2.7
+NJ-5647,2024-02-18,133,Data Analyst,Carbon,Fintech,Port Harcourt,Senior Level,Hybrid,809000,"SQL, Tableau",1140,152,13.3
+NJ-5648,2024-04-17,74,Sales Executive,TeamApt,Fintech,Port Harcourt,Entry Level,Remote,515000,"Negotiation, Excel",788,214,27.2
+NJ-5649,2024-06-24,6,Project Manager,MTN Nigeria,Telecom,Lagos,Entry Level,Full-Time,524000,"Agile, MS Project, Risk Management",1926,48,2.5
+NJ-5650,2024-06-01,29,Data Analyst,TeamApt,Fintech,Abuja,Senior Level,Hybrid,758000,"SQL, Excel, Power BI, Tableau",1099,42,3.8
+NJ-5651,2024-03-05,117,Data Scientist,FairMoney,Fintech,Lagos,Entry Level,Hybrid,323000,"Statistics, Python, TensorFlow",2116,322,15.2
+NJ-5652,2024-03-07,115,DevOps Engineer,Access Bank,Banking,Port Harcourt,Senior Level,Full-Time,493000,"Linux, Kubernetes",745,133,17.9
+NJ-5653,2024-03-21,101,Machine Learning Engineer,Konga,E-commerce,Port Harcourt,Entry Level,Full-Time,478000,"TensorFlow, PyTorch, Python",230,21,9.1
+NJ-5654,2024-03-21,101,Machine Learning Engineer,GTBank,Banking,Enugu,Mid Level,Full-Time,338000,"PyTorch, SQL, TensorFlow, Python",2062,396,19.2
+NJ-5655,2024-01-14,168,Business Analyst,FairMoney,Fintech,Remote,Manager,Contract,1031000,"SQL, Jira",991,98,9.9
+NJ-5656,2024-05-23,38,Data Analyst,TeamApt,Fintech,Kano,Entry Level,Full-Time,180000,"Python, Excel, SQL",2037,239,11.7
+NJ-5657,2024-02-16,135,Machine Learning Engineer,Interswitch,Fintech,Remote,Senior Level,Full-Time,383000,"TensorFlow, PyTorch",739,196,26.5
+NJ-5658,2024-04-16,75,Financial Analyst,GTBank,Banking,Ibadan,Senior Level,Contract,506000,"Power BI, Financial Modelling",364,36,9.9
+NJ-5659,2024-03-23,99,Project Manager,TeamApt,Fintech,Enugu,Entry Level,Full-Time,349000,"PMP, Risk Management, Agile, Stakeholder Mgmt",679,12,1.8
+NJ-5660,2024-01-12,170,Data Scientist,Cowrywise,Fintech,Remote,Senior Level,Full-Time,1029000,"Statistics, Python, Machine Learning",1905,171,9.0
+NJ-5661,2024-01-19,163,Sales Executive,Moniepoint,Fintech,Abuja,Entry Level,Full-Time,537000,"Negotiation, CRM, Communication",2291,313,13.7
+NJ-5662,2024-02-11,140,DevOps Engineer,Andela,Tech,Port Harcourt,Entry Level,Full-Time,409000,"Docker, Kubernetes",1641,211,12.9
+NJ-5663,2024-06-19,11,Product Manager,MTN Nigeria,Telecom,Lagos,Entry Level,Remote,586000,"User Research, Jira, Product Strategy",443,99,22.3
+NJ-5664,2024-04-04,87,Financial Analyst,Dangote Group,Manufacturing,Port Harcourt,Mid Level,Full-Time,341000,"Power BI, Bloomberg, Excel, Financial Modelling",813,227,27.9
+NJ-5665,2024-03-15,107,HR Manager,PiggyVest,Fintech,Lagos,Entry Level,Full-Time,443000,"Excel, Training, Recruitment, HR Software",1967,228,11.6
+NJ-5666,2024-03-16,106,Data Scientist,TeamApt,Fintech,Kano,Entry Level,Full-Time,279000,"Statistics, TensorFlow",2378,29,1.2
+NJ-5667,2024-03-31,91,Financial Analyst,Andela,Tech,Lagos,Mid Level,Contract,417000,"Bloomberg, SQL",1093,304,27.8
+NJ-5668,2024-01-22,160,Data Scientist,Carbon,Fintech,Lagos,Entry Level,Contract,247000,"TensorFlow, Python",1754,365,20.8
+NJ-5669,2024-02-17,134,Product Manager,Konga,E-commerce,Ibadan,Senior Level,Remote,436000,"SQL, User Research, Agile, Product Strategy",370,100,27.0
+NJ-5670,2024-01-04,178,Marketing Analyst,GTBank,Banking,Remote,Senior Level,Full-Time,209000,"Meta Ads, Google Analytics",753,172,22.8
+NJ-5671,2024-06-25,5,Machine Learning Engineer,Cowrywise,Fintech,Enugu,Mid Level,Contract,590000,"MLOps, PyTorch, SQL, TensorFlow",1667,159,9.5
+NJ-5672,2024-06-15,15,Data Scientist,MTN Nigeria,Telecom,Abuja,Entry Level,Full-Time,204000,"Machine Learning, Python, TensorFlow, Statistics",644,171,26.6
+NJ-5673,2024-02-07,144,Software Engineer,PiggyVest,Fintech,Remote,Mid Level,Remote,450000,"React, Node.js",1991,221,11.1
+NJ-5674,2024-05-29,32,Data Analyst,Interswitch,Fintech,Abuja,Manager,Remote,1367000,"Excel, Python, SQL",1043,108,10.4
+NJ-5675,2024-05-06,55,Product Manager,Moniepoint,Fintech,Remote,Senior Level,Full-Time,204000,"Product Strategy, User Research",2420,310,12.8
+NJ-5676,2024-05-15,46,Sales Executive,FairMoney,Fintech,Kano,Entry Level,Full-Time,469000,"Communication, Salesforce, CRM, Negotiation",127,32,25.2
+NJ-5677,2024-06-14,16,Marketing Analyst,Konga,E-commerce,Ibadan,Entry Level,Remote,419000,"Google Analytics, Meta Ads, Excel",1470,234,15.9
+NJ-5678,2024-02-26,125,Sales Executive,PiggyVest,Fintech,Lagos,Entry Level,Remote,446000,"Salesforce, Excel, Negotiation",2457,355,14.4
+NJ-5679,2024-06-16,14,UI/UX Designer,OPay,Fintech,Remote,Senior Level,Contract,269000,"User Research, Prototyping, Sketch",1525,246,16.1
+NJ-5680,2024-02-10,141,Project Manager,Airtel Nigeria,Telecom,Ibadan,Entry Level,Contract,245000,"Risk Management, Agile, PMP, MS Project",2065,56,2.7
+NJ-5681,2024-04-01,90,Project Manager,PiggyVest,Fintech,Port Harcourt,Mid Level,Full-Time,225000,"MS Project, Stakeholder Mgmt",699,49,7.0
+NJ-5682,2024-05-04,57,Cybersecurity Analyst,Carbon,Fintech,Lagos,Senior Level,Full-Time,260000,"Network Security, SIEM, Python, Compliance",1106,179,16.2
+NJ-5683,2024-01-13,169,Project Manager,Jumia Nigeria,E-commerce,Remote,Entry Level,Remote,340000,"Stakeholder Mgmt, PMP",1843,239,13.0
+NJ-5684,2024-02-22,129,Cybersecurity Analyst,Interswitch,Fintech,Lagos,Senior Level,Contract,253000,"SIEM, ISO 27001, Compliance, Python",1531,85,5.6
+NJ-5685,2024-03-26,96,Sales Executive,Access Bank,Banking,Enugu,Mid Level,Contract,584000,"Excel, Negotiation",614,36,5.9
+NJ-5686,2024-03-14,108,Cybersecurity Analyst,Dangote Group,Manufacturing,Port Harcourt,Manager,Remote,203000,"Compliance, Python",2118,92,4.3
+NJ-5687,2024-02-28,123,Data Scientist,GTBank,Banking,Kano,Senior Level,Full-Time,1030000,"Machine Learning, Statistics, SQL, TensorFlow",615,114,18.5
+NJ-5688,2024-01-03,179,DevOps Engineer,PiggyVest,Fintech,Port Harcourt,Manager,Contract,558000,"Docker, CI/CD, Linux",2169,40,1.8
+NJ-5689,2024-06-18,12,Data Scientist,Konga,E-commerce,Kano,Mid Level,Remote,628000,"TensorFlow, Python",668,152,22.8
+NJ-5690,2024-03-12,110,Data Analyst,Carbon,Fintech,Kano,Mid Level,Remote,484000,"Power BI, Tableau, SQL, Python",2211,317,14.3
+NJ-5691,2024-06-15,15,Cloud Engineer,MTN Nigeria,Telecom,Enugu,Mid Level,Contract,485000,"Docker, Terraform, GCP, Azure",1706,106,6.2
+NJ-5692,2024-05-10,51,Cloud Engineer,Access Bank,Banking,Lagos,Entry Level,Full-Time,580000,"Azure, GCP, AWS, Terraform",2310,164,7.1
+NJ-5693,2024-05-09,52,Financial Analyst,Konga,E-commerce,Remote,Mid Level,Full-Time,483000,"SQL, Financial Modelling, Bloomberg, Power BI",502,20,4.0
+NJ-5694,2024-04-26,65,Cybersecurity Analyst,Jumia Nigeria,E-commerce,Kano,Mid Level,Full-Time,225000,"SIEM, Compliance, Network Security, ISO 27001",1438,125,8.7
+NJ-5695,2024-03-13,109,Project Manager,Moniepoint,Fintech,Ibadan,Senior Level,Hybrid,549000,"Stakeholder Mgmt, Agile, Risk Management, MS Project",2396,349,14.6
+NJ-5696,2024-02-07,144,Business Analyst,Sterling Bank,Banking,Ibadan,Senior Level,Full-Time,771000,"SQL, Power BI, Jira, Excel",1793,215,12.0
+NJ-5697,2024-05-14,47,Data Scientist,Andela,Tech,Lagos,Mid Level,Full-Time,513000,"Python, SQL, TensorFlow",1699,306,18.0
+NJ-5698,2024-04-16,75,Financial Analyst,Carbon,Fintech,Remote,Mid Level,Full-Time,462000,"Bloomberg, Power BI, SQL, Financial Modelling",717,41,5.7
+NJ-5699,2024-04-26,65,Financial Analyst,MTN Nigeria,Telecom,Port Harcourt,Senior Level,Full-Time,569000,"Power BI, Excel, SQL, Bloomberg",1988,21,1.1
+NJ-5700,2024-05-26,35,Sales Executive,Airtel Nigeria,Telecom,Ibadan,Mid Level,Hybrid,515000,"CRM, Communication, Excel",1236,25,2.0
+NJ-5701,2024-02-06,145,Financial Analyst,MTN Nigeria,Telecom,Lagos,Mid Level,Hybrid,359000,"Bloomberg, Excel, Power BI",2465,220,8.9
+NJ-5702,2024-01-18,164,Data Analyst,Access Bank,Banking,Kano,Entry Level,Remote,278000,"Python, Power BI",233,58,24.9
+NJ-5703,2024-05-09,52,Machine Learning Engineer,Moniepoint,Fintech,Kano,Mid Level,Hybrid,398000,"SQL, TensorFlow, Python",1937,394,20.3
+NJ-5704,2024-04-11,80,Machine Learning Engineer,Cowrywise,Fintech,Abuja,Senior Level,Full-Time,528000,"SQL, MLOps, TensorFlow, Python",1438,281,19.5
+NJ-5705,2024-06-13,17,Data Analyst,Cowrywise,Fintech,Enugu,Entry Level,Full-Time,193000,"Python, Power BI, Excel, Tableau",2341,48,2.1
+NJ-5706,2024-01-31,151,Software Engineer,OPay,Fintech,Ibadan,Mid Level,Full-Time,649000,"JavaScript, Node.js, React, Python",2228,97,4.4
+NJ-5707,2024-04-12,79,Data Analyst,GTBank,Banking,Remote,Entry Level,Remote,266000,"Tableau, Power BI",2462,28,1.1
+NJ-5708,2024-01-30,152,Machine Learning Engineer,Flutterwave,Fintech,Kano,Mid Level,Full-Time,477000,"MLOps, PyTorch, Python",456,143,31.4
+NJ-5709,2024-06-06,24,Business Analyst,Access Bank,Banking,Abuja,Entry Level,Remote,180000,"Stakeholder Management, SQL, Excel",1382,97,7.0
+NJ-5710,2024-01-14,168,Data Analyst,Paystack,Fintech,Kano,Mid Level,Full-Time,408000,"Power BI, Excel, Python",879,127,14.4
+NJ-5711,2024-03-22,100,Project Manager,OPay,Fintech,Ibadan,Entry Level,Contract,464000,"PMP, MS Project, Stakeholder Mgmt",1953,288,14.7
+NJ-5712,2024-05-22,39,DevOps Engineer,Andela,Tech,Port Harcourt,Entry Level,Contract,210000,"Linux, Docker, CI/CD",564,82,14.5
+NJ-5713,2024-03-03,119,Marketing Analyst,PiggyVest,Fintech,Port Harcourt,Entry Level,Contract,307000,"Excel, SQL",2251,221,9.8
+NJ-5714,2024-05-03,58,Cloud Engineer,FairMoney,Fintech,Port Harcourt,Entry Level,Remote,525000,"Azure, AWS, Terraform",1169,311,26.6
+NJ-5715,2024-05-16,45,Product Manager,Sterling Bank,Banking,Kano,Senior Level,Full-Time,468000,"Agile, Jira, SQL",2356,40,1.7
+NJ-5716,2024-06-23,7,Product Manager,Andela,Tech,Port Harcourt,Senior Level,Remote,580000,"SQL, Product Strategy, Agile, Jira",1453,330,22.7
+NJ-5717,2024-01-05,177,Product Manager,Cowrywise,Fintech,Kano,Entry Level,Hybrid,379000,"Product Strategy, SQL",597,170,28.5
+NJ-5718,2024-04-10,81,Cloud Engineer,Flutterwave,Fintech,Ibadan,Mid Level,Hybrid,553000,"Terraform, Docker",2254,46,2.0
+NJ-5719,2024-06-02,28,Project Manager,Andela,Tech,Ibadan,Entry Level,Remote,552000,"PMP, MS Project, Agile",1516,203,13.4
+NJ-5720,2024-03-12,110,Business Analyst,Flutterwave,Fintech,Lagos,Mid Level,Hybrid,397000,"SQL, Excel",1515,103,6.8
+NJ-5721,2024-05-06,55,Data Scientist,OPay,Fintech,Enugu,Mid Level,Remote,523000,"SQL, Python, Machine Learning",906,8,0.9
+NJ-5722,2024-06-17,13,Software Engineer,Sterling Bank,Banking,Lagos,Senior Level,Contract,909000,"Docker, JavaScript",2367,349,14.7
+NJ-5723,2024-05-25,36,HR Manager,OPay,Fintech,Ibadan,Entry Level,Contract,591000,"Excel, Labour Law",983,272,27.7
+NJ-5724,2024-01-01,181,Sales Executive,GTBank,Banking,Abuja,Senior Level,Full-Time,563000,"Communication, Negotiation, Salesforce, Excel",1799,333,18.5
+NJ-5725,2024-04-02,89,HR Manager,Paystack,Fintech,Remote,Manager,Full-Time,413000,"HR Software, Recruitment, Excel",2168,393,18.1
+NJ-5726,2024-03-26,96,Data Analyst,Zenith Bank,Banking,Lagos,Entry Level,Full-Time,268000,"Python, Excel, Tableau",385,117,30.4
+NJ-5727,2024-03-25,97,Marketing Analyst,Flutterwave,Fintech,Enugu,Entry Level,Contract,239000,"SQL, Power BI",1323,37,2.8
+NJ-5728,2024-05-01,60,HR Manager,Interswitch,Fintech,Lagos,Mid Level,Remote,511000,"Labour Law, Training, HR Software, Recruitment",1026,179,17.4
+NJ-5729,2024-05-28,33,Cybersecurity Analyst,Paystack,Fintech,Remote,Mid Level,Remote,238000,"ISO 27001, Compliance, SIEM, Network Security",561,26,4.6
+NJ-5730,2024-01-15,167,Data Analyst,Paystack,Fintech,Port Harcourt,Mid Level,Remote,317000,"Python, Excel",1284,317,24.7
+NJ-5731,2024-06-07,23,HR Manager,PiggyVest,Fintech,Lagos,Entry Level,Full-Time,227000,"Recruitment, Training, HR Software",1733,124,7.2
+NJ-5732,2024-06-15,15,Cybersecurity Analyst,OPay,Fintech,Remote,Senior Level,Full-Time,401000,"Compliance, SIEM, Network Security",156,34,21.8
+NJ-5733,2024-06-12,18,Financial Analyst,Konga,E-commerce,Ibadan,Entry Level,Full-Time,512000,"Excel, Financial Modelling, SQL, Power BI",2134,136,6.4
+NJ-5734,2024-02-02,149,UI/UX Designer,PiggyVest,Fintech,Port Harcourt,Senior Level,Full-Time,327000,"Figma, Prototyping",1326,304,22.9
+NJ-5735,2024-03-20,102,DevOps Engineer,Carbon,Fintech,Enugu,Senior Level,Full-Time,484000,"Kubernetes, CI/CD",1454,154,10.6
+NJ-5736,2024-04-18,73,UI/UX Designer,Flutterwave,Fintech,Ibadan,Mid Level,Contract,230000,"Prototyping, Figma",1458,105,7.2
+NJ-5737,2024-06-06,24,Software Engineer,Dangote Group,Manufacturing,Remote,Entry Level,Full-Time,305000,"Node.js, React, Docker, JavaScript",1277,219,17.1
+NJ-5738,2024-02-27,124,UI/UX Designer,Airtel Nigeria,Telecom,Lagos,Mid Level,Remote,222000,"Adobe XD, Figma, Sketch",993,243,24.5
+NJ-5739,2024-01-02,180,Marketing Analyst,Dangote Group,Manufacturing,Abuja,Mid Level,Remote,374000,"Meta Ads, SQL, Power BI, Google Analytics",1536,10,0.7
+NJ-5740,2024-01-12,170,Data Scientist,Jumia Nigeria,E-commerce,Lagos,Mid Level,Full-Time,631000,"Statistics, SQL",171,17,9.9
+NJ-5741,2024-02-20,131,Software Engineer,Access Bank,Banking,Abuja,Entry Level,Full-Time,226000,"Docker, JavaScript, Python",138,16,11.6
+NJ-5742,2024-04-26,65,Cybersecurity Analyst,GTBank,Banking,Lagos,Entry Level,Contract,399000,"SIEM, Python, ISO 27001, Network Security",1033,194,18.8
+NJ-5743,2024-02-03,148,Project Manager,Jumia Nigeria,E-commerce,Enugu,Entry Level,Contract,527000,"PMP, Stakeholder Mgmt, Risk Management",826,103,12.5
+NJ-5744,2024-05-17,44,Financial Analyst,Sterling Bank,Banking,Enugu,Mid Level,Contract,534000,"Excel, Financial Modelling",1254,81,6.5
+NJ-5745,2024-04-30,61,UI/UX Designer,Zenith Bank,Banking,Lagos,Mid Level,Full-Time,266000,"Prototyping, User Research, Figma, Sketch",315,26,8.3
+NJ-5746,2024-03-23,99,Financial Analyst,Sterling Bank,Banking,Remote,Senior Level,Remote,396000,"Power BI, Bloomberg, Excel",1581,274,17.3
+NJ-5747,2024-02-26,125,Sales Executive,TeamApt,Fintech,Enugu,Manager,Full-Time,505000,"Communication, CRM, Salesforce",881,236,26.8
+NJ-5748,2024-02-04,147,Cybersecurity Analyst,Zenith Bank,Banking,Port Harcourt,Entry Level,Full-Time,398000,"Network Security, Python, ISO 27001, SIEM",394,42,10.7
+NJ-5749,2024-04-20,71,Machine Learning Engineer,Carbon,Fintech,Kano,Entry Level,Full-Time,469000,"PyTorch, MLOps, TensorFlow, SQL",1725,193,11.2
+NJ-5750,2024-04-01,90,Project Manager,TeamApt,Fintech,Kano,Entry Level,Full-Time,432000,"MS Project, PMP",387,42,10.9
+NJ-5751,2024-01-19,163,Cybersecurity Analyst,Carbon,Fintech,Ibadan,Mid Level,Full-Time,345000,"SIEM, ISO 27001",1525,24,1.6
+NJ-5752,2024-05-19,42,Financial Analyst,Dangote Group,Manufacturing,Kano,Entry Level,Full-Time,359000,"SQL, Financial Modelling, Power BI, Excel",1119,9,0.8
+NJ-5753,2024-06-16,14,Project Manager,Access Bank,Banking,Kano,Senior Level,Remote,412000,"Stakeholder Mgmt, PMP, Agile",2149,394,18.3
+NJ-5754,2024-04-28,63,Business Analyst,Sterling Bank,Banking,Abuja,Entry Level,Remote,264000,"Jira, Stakeholder Management",1445,48,3.3
+NJ-5755,2024-02-05,146,UI/UX Designer,Dangote Group,Manufacturing,Port Harcourt,Senior Level,Contract,310000,"User Research, Figma, Adobe XD",2415,70,2.9
+NJ-5756,2024-06-24,6,Product Manager,Flutterwave,Fintech,Port Harcourt,Senior Level,Remote,378000,"Product Strategy, User Research",1702,395,23.2
+NJ-5757,2024-05-25,36,Project Manager,FairMoney,Fintech,Kano,Mid Level,Full-Time,217000,"Agile, MS Project",2400,205,8.5
+NJ-5758,2024-06-12,18,DevOps Engineer,Dangote Group,Manufacturing,Port Harcourt,Entry Level,Full-Time,449000,"AWS, CI/CD",1297,52,4.0
+NJ-5759,2024-01-18,164,Business Analyst,Interswitch,Fintech,Enugu,Mid Level,Full-Time,461000,"Stakeholder Management, Excel, Jira, Power BI",1630,150,9.2
+NJ-5760,2024-03-24,98,Software Engineer,Zenith Bank,Banking,Kano,Senior Level,Full-Time,680000,"Docker, Python, Node.js",1732,205,11.8
+NJ-5761,2024-03-20,102,Business Analyst,Interswitch,Fintech,Abuja,Mid Level,Full-Time,298000,"SQL, Jira, Excel",1820,368,20.2
+NJ-5762,2024-03-11,111,HR Manager,TeamApt,Fintech,Abuja,Mid Level,Hybrid,508000,"Training, Recruitment",876,8,0.9
+NJ-5763,2024-05-27,34,Business Analyst,Cowrywise,Fintech,Lagos,Senior Level,Contract,629000,"Power BI, Stakeholder Management, SQL, Jira",210,16,7.6
+NJ-5764,2024-03-04,118,Product Manager,Cowrywise,Fintech,Kano,Senior Level,Remote,356000,"User Research, Jira, Product Strategy",785,226,28.8
+NJ-5765,2024-06-09,21,Machine Learning Engineer,Sterling Bank,Banking,Enugu,Entry Level,Contract,406000,"Python, TensorFlow, SQL, MLOps",2252,154,6.8
+NJ-5766,2024-01-20,162,HR Manager,Andela,Tech,Enugu,Senior Level,Hybrid,459000,"Training, HR Software, Excel",480,134,27.9
+NJ-5767,2024-01-19,163,Project Manager,Konga,E-commerce,Port Harcourt,Mid Level,Full-Time,465000,"Risk Management, PMP",1941,200,10.3
+NJ-5768,2024-06-20,10,UI/UX Designer,Sterling Bank,Banking,Remote,Entry Level,Full-Time,331000,"Adobe XD, Sketch",1951,253,13.0
+NJ-5769,2024-02-11,140,Machine Learning Engineer,Andela,Tech,Lagos,Mid Level,Full-Time,429000,"MLOps, PyTorch",748,219,29.3
+NJ-5770,2024-06-22,8,Data Analyst,OPay,Fintech,Lagos,Entry Level,Full-Time,252000,"Python, Tableau",1169,83,7.1
+NJ-5771,2024-06-11,19,Machine Learning Engineer,Jumia Nigeria,E-commerce,Abuja,Entry Level,Full-Time,554000,"TensorFlow, MLOps, PyTorch, Python",2191,333,15.2
+NJ-5772,2024-02-21,130,HR Manager,Interswitch,Fintech,Port Harcourt,Senior Level,Full-Time,514000,"HR Software, Recruitment",1072,196,18.3
+NJ-5773,2024-01-25,157,Cloud Engineer,Zenith Bank,Banking,Abuja,Entry Level,Full-Time,208000,"Azure, AWS, Terraform",737,190,25.8
+NJ-5774,2024-04-19,72,Business Analyst,Paystack,Fintech,Port Harcourt,Mid Level,Remote,365000,"SQL, Jira, Power BI, Stakeholder Management",544,64,11.8
+NJ-5775,2024-04-27,64,Software Engineer,Interswitch,Fintech,Kano,Mid Level,Full-Time,516000,"Node.js, JavaScript",951,38,4.0
+NJ-5776,2024-05-17,44,HR Manager,GTBank,Banking,Enugu,Mid Level,Full-Time,315000,"Labour Law, Recruitment, HR Software",2381,92,3.9
+NJ-5777,2024-06-19,11,Product Manager,Interswitch,Fintech,Ibadan,Mid Level,Contract,404000,"Jira, SQL, Agile, User Research",2024,39,1.9
+NJ-5778,2024-06-06,24,UI/UX Designer,Flutterwave,Fintech,Ibadan,Manager,Full-Time,468000,"Adobe XD, Figma, User Research, Sketch",558,84,15.1
+NJ-5779,2024-02-08,143,Software Engineer,PiggyVest,Fintech,Remote,Entry Level,Full-Time,216000,"Node.js, React, Python",1589,109,6.9
+NJ-5780,2024-06-13,17,HR Manager,Paystack,Fintech,Abuja,Manager,Contract,433000,"Labour Law, Excel, Recruitment, Training",212,58,27.4
+NJ-5781,2024-01-14,168,HR Manager,Access Bank,Banking,Remote,Entry Level,Remote,374000,"Excel, Training, Labour Law",1067,118,11.1
+NJ-5782,2024-02-19,132,Marketing Analyst,Sterling Bank,Banking,Ibadan,Mid Level,Full-Time,203000,"Meta Ads, Google Analytics",263,86,32.7
+NJ-5783,2024-04-19,72,Business Analyst,Dangote Group,Manufacturing,Abuja,Entry Level,Contract,194000,"Jira, Excel",1963,164,8.4
+NJ-5784,2024-02-21,130,Business Analyst,Dangote Group,Manufacturing,Abuja,Mid Level,Contract,359000,"Jira, Stakeholder Management, Power BI",1163,251,21.6
+NJ-5785,2024-01-06,176,Data Scientist,Jumia Nigeria,E-commerce,Port Harcourt,Mid Level,Full-Time,622000,"Statistics, TensorFlow, Python, Machine Learning",1612,223,13.8
+NJ-5786,2024-03-06,116,Cybersecurity Analyst,Andela,Tech,Remote,Manager,Full-Time,482000,"ISO 27001, Network Security",1608,242,15.0
+NJ-5787,2024-02-09,142,Product Manager,Cowrywise,Fintech,Kano,Mid Level,Contract,238000,"Jira, Product Strategy, Agile",826,7,0.8
+NJ-5788,2024-03-19,103,Data Analyst,Carbon,Fintech,Enugu,Senior Level,Full-Time,768000,"Power BI, Excel, SQL",2459,41,1.7
+NJ-5789,2024-05-05,56,DevOps Engineer,Paystack,Fintech,Lagos,Mid Level,Contract,302000,"AWS, Linux, CI/CD",1558,361,23.2
+NJ-5790,2024-06-03,27,Data Analyst,Sterling Bank,Banking,Port Harcourt,Senior Level,Full-Time,568000,"Python, SQL, Excel",1915,353,18.4
+NJ-5791,2024-06-13,17,Business Analyst,GTBank,Banking,Abuja,Mid Level,Hybrid,322000,"Excel, Jira",1624,208,12.8
+NJ-5792,2024-06-26,4,Sales Executive,Moniepoint,Fintech,Lagos,Mid Level,Full-Time,422000,"Salesforce, Negotiation",1287,261,20.3
+NJ-5793,2024-02-06,145,Financial Analyst,Sterling Bank,Banking,Ibadan,Mid Level,Full-Time,581000,"Excel, SQL",1151,112,9.7
+NJ-5794,2024-06-27,3,Cloud Engineer,Sterling Bank,Banking,Enugu,Mid Level,Hybrid,458000,"AWS, Docker",1761,273,15.5
+NJ-5795,2024-05-08,53,DevOps Engineer,Access Bank,Banking,Enugu,Mid Level,Full-Time,298000,"Kubernetes, Linux, CI/CD, Docker",501,120,24.0
+NJ-5796,2024-04-22,69,Marketing Analyst,Dangote Group,Manufacturing,Abuja,Entry Level,Remote,598000,"Excel, Meta Ads",497,47,9.5
+NJ-5797,2024-05-02,59,Data Scientist,Access Bank,Banking,Lagos,Mid Level,Full-Time,579000,"Statistics, Machine Learning",2037,349,17.1
+NJ-5798,2024-05-13,48,Project Manager,Interswitch,Fintech,Lagos,Entry Level,Remote,204000,"Stakeholder Mgmt, PMP, Risk Management, MS Project",79,17,21.5
+NJ-5799,2024-04-04,87,Marketing Analyst,Carbon,Fintech,Remote,Entry Level,Full-Time,597000,"Power BI, Meta Ads, SQL",1455,166,11.4
+NJ-5800,2024-04-26,65,Cybersecurity Analyst,Zenith Bank,Banking,Kano,Senior Level,Full-Time,230000,"Python, SIEM, Compliance",1695,376,22.2
